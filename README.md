@@ -10,6 +10,7 @@ Each mock below passed `fakestack test`, which writes data to the running contai
 | Cloud | Mock | Service | Docker image |
 |---|---|---|---|
 | aws | `dynamodb` | DynamoDB | `amazon/dynamodb-local:latest` |
+| aws | `sqs` | SQS | `softwaremill/elasticmq-native:latest` |
 <!-- /mocks -->
 
 [SERVICES.md](SERVICES.md) lists every service the three clouds publish an API definition for. Most of them have no mock yet.

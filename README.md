@@ -27,6 +27,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | aws | `rds` | RDS management API | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `route53` | Route 53 | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `s3` | S3 | `motoserver/moto:latest` | Apache-2.0 |
+| aws | `secretsmanager` | Secrets Manager | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `sns` | SNS | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `sqs` | SQS | `softwaremill/elasticmq-native:latest` | Apache-2.0 |
 | aws | `ssm` | Systems Manager Parameter Store | `motoserver/moto:latest` | Apache-2.0 |

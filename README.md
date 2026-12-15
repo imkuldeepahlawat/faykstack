@@ -89,6 +89,26 @@ f7k test sqs                                # tests one mock
 
 `test` handles one mock at a time. It pulls the image, starts it, tests it, then deletes the container and the image. It keeps an image you already had.
 
+## Network
+
+Every mock joins a private Docker network called `faykstack` and is reachable there by its own name, for example `http://sqs:9324`. Your own containers can join it too:
+
+```sh
+docker run --network faykstack my-app
+f7k env sqs --internal        # prints the settings to use inside that network
+```
+
+By default, `start` also opens the mock's main port on localhost. You can change that:
+
+```sh
+f7k start sqs --internal      # reachable only on the private network
+f7k expose sqs 9324           # opens a port on localhost, using a free port
+f7k unexpose sqs 9324         # closes it again
+f7k expose spanner 9010 --port 9010   # Spanner's gRPC port, used by Google's client libraries
+```
+
+`expose` works for any TCP port the container listens on. It does not check that something is listening. It runs a small forwarder container from the `alpine/socat` image. Ports open on localhost only, not to other machines on your network. The network is deleted when its last container stops.
+
 ## Add a service
 
 Each service is one file in `src/services/`, developed on its own `service/<name>` branch.

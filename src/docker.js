@@ -1,7 +1,7 @@
 import { spawnSync } from 'node:child_process'
 
-const LABEL = 'fakestack'
-const containerName = (id) => `fakestack-${id}`
+const LABEL = 'faykstack'
+const containerName = (id) => `faykstack-${id}`
 
 // `show` streams to stderr, so stdout stays safe to eval.
 function docker(args, { show = false, allowFailure = false } = {}) {

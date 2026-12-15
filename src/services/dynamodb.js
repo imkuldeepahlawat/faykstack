@@ -14,6 +14,7 @@ export default {
   title: 'DynamoDB',
   covers: ['dynamodb', 'dynamodbstreams'],
   image: 'amazon/dynamodb-local:latest',
+  license: 'Proprietary',
   port: 8000,
   env: (url) => awsEnv(url, 'DYNAMODB'),
   probe,

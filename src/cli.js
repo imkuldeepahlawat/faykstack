@@ -4,14 +4,14 @@ import { parseArgs } from 'node:util'
 import * as docker from './docker.js'
 import { MOCKS } from './mocks.js'
 
-const USAGE = `fakestack: run local mocks of AWS, GCP and Azure services from Docker images
+const USAGE = `faykstack: run local mocks of AWS, GCP and Azure services from Docker images
 
-  fakestack services [--cloud aws|gcp|azure] [--search text] [--json]
-  fakestack images                list the mocks that can be started
-  fakestack start <mock> [--port n] pull if needed, start, print client settings
-  fakestack stop <mock> [--image] delete the container, and its image with --image
-  fakestack status                list started mocks
-  fakestack test <mock>           pull, start, test, then delete what it pulled`
+  faykstack services [--cloud aws|gcp|azure] [--search text] [--json]
+  faykstack images                list the mocks that can be started
+  faykstack start <mock> [--port n] pull if needed, start, print client settings
+  faykstack stop <mock> [--image] delete the container, and its image with --image
+  faykstack status                list started mocks
+  faykstack test <mock>           pull, start, test, then delete what it pulled`
 
 const { values: flags, positionals: [command, id] } = parseArgs({
   allowPositionals: true,
@@ -43,7 +43,7 @@ const COMMANDS = {
   async start() {
     const spec = mock()
     docker.requireDaemon()
-    if (docker.running().some((c) => c.id === id)) throw new Error(`${id} already exists. Run: fakestack stop ${id}`)
+    if (docker.running().some((c) => c.id === id)) throw new Error(`${id} already exists. Run: faykstack stop ${id}`)
     if (!docker.hasImage(spec.image)) docker.pull(spec.image)
     let url
     try { url = await docker.start(id, spec, flags.port) } catch (err) { docker.removeContainer(id); throw err }

@@ -21,6 +21,7 @@ export default {
   title: 'Step Functions',
   covers: ['stepfunctions'],
   image: 'amazon/aws-stepfunctions-local:latest',
+  license: 'Proprietary',
   port: 8083,
   env: (url) => awsEnv(url, 'SFN'),
   probe,

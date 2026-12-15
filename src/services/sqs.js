@@ -15,6 +15,7 @@ export default {
   title: 'SQS',
   covers: ['sqs'],
   image: 'softwaremill/elasticmq-native:latest',
+  license: 'Apache-2.0',
   port: 9324,
   env: (url) => awsEnv(url, 'SQS'),
   probe,

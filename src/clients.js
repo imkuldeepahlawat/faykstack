@@ -35,4 +35,4 @@ export const awsEnv = (url, suffix) => ({
 })
 
 export const gcloudEmulator = (name, port) =>
-  ['gcloud', 'beta', 'emulators', name, 'start', `--host-port=0.0.0.0:${port}`, '--project=fakestack']
+  ['gcloud', 'beta', 'emulators', name, 'start', `--host-port=0.0.0.0:${port}`, '--project=faykstack']

@@ -1,25 +1,27 @@
-# fakestack
+# faykstack
 
 A Node.js CLI that runs local mocks of AWS, GCP and Azure services from Docker images, so you can develop and test without a cloud account.
 
 ## Mocks
 
-Each mock below passed `fakestack test`, which writes data to the running container and reads it back.
+Each mock below passed `f7k test`, which writes data to the running container and reads it back.
 
 <!-- mocks -->
-| Cloud | Mock | Service | Docker image |
-|---|---|---|---|
-| aws | `dynamodb` | DynamoDB | `amazon/dynamodb-local:latest` |
-| aws | `kms` | KMS | `nsmithuk/local-kms:latest` |
-| aws | `moto` | Moto (many AWS services) | `motoserver/moto:latest` |
-| aws | `sqs` | SQS | `softwaremill/elasticmq-native:latest` |
-| aws | `stepfunctions` | Step Functions | `amazon/aws-stepfunctions-local:latest` |
-| gcp | `bigquery` | BigQuery | `ghcr.io/goccy/bigquery-emulator:latest` |
-| gcp | `firestore` | Firestore | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` |
-| gcp | `pubsub` | Pub/Sub | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` |
-| gcp | `spanner` | Spanner | `gcr.io/cloud-spanner-emulator/emulator:latest` |
-| gcp | `storage` | Cloud Storage | `fsouza/fake-gcs-server:latest` |
+| Cloud | Mock | Service | Docker image | License |
+|---|---|---|---|---|
+| aws | `dynamodb` | DynamoDB | `amazon/dynamodb-local:latest` | Proprietary |
+| aws | `kms` | KMS | `nsmithuk/local-kms:latest` | MIT |
+| aws | `moto` | Moto (many AWS services) | `motoserver/moto:latest` | Apache-2.0 |
+| aws | `sqs` | SQS | `softwaremill/elasticmq-native:latest` | Apache-2.0 |
+| aws | `stepfunctions` | Step Functions | `amazon/aws-stepfunctions-local:latest` | Proprietary |
+| gcp | `bigquery` | BigQuery | `ghcr.io/goccy/bigquery-emulator:latest` | MIT |
+| gcp | `firestore` | Firestore | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` | Proprietary |
+| gcp | `pubsub` | Pub/Sub | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` | Proprietary |
+| gcp | `spanner` | Spanner | `gcr.io/cloud-spanner-emulator/emulator:latest` | Apache-2.0 |
+| gcp | `storage` | Cloud Storage | `fsouza/fake-gcs-server:latest` | BSD-2-Clause |
 <!-- /mocks -->
+
+The project prefers open source images. It uses a proprietary one only where no open source image has passed the tests for that service.
 
 [SERVICES.md](SERVICES.md) lists every service the three clouds publish an API definition for. Most of them have no mock yet.
 
@@ -28,26 +30,28 @@ Each mock below passed `fakestack test`, which writes data to the running contai
 You need Node.js 20 or later and Docker. Testing the AWS mocks also needs the AWS CLI.
 
 ```sh
-git clone https://github.com/imkuldeepahlawat/fakestack.git
-cd fakestack
+git clone https://github.com/imkuldeepahlawat/faykstack.git
+cd faykstack
 npm link
 ```
+
+This installs two commands that do the same thing: `faykstack` and the shorter `f7k`.
 
 ## Use
 
 ```sh
-fakestack start dynamodb      # starts the container and prints the settings your client needs
-eval "$(fakestack start sqs)" # starts it and applies those settings to this shell
-fakestack status              # shows what is running
-fakestack stop dynamodb       # deletes the container, add --image to delete the image too
+f7k start dynamodb      # starts the container and prints the settings your client needs
+eval "$(f7k start sqs)" # starts it and applies those settings to this shell
+f7k status              # shows what is running
+f7k stop dynamodb       # deletes the container, add --image to delete the image too
 ```
 
 Docker picks a free port. Use `--port 8000` to choose one. Data is lost when the container is deleted.
 
 ```sh
-fakestack services --cloud gcp --search storage   # searches the full service list
-fakestack images                                  # lists the mocks
-fakestack test sqs                                # tests one mock
+f7k services --cloud gcp --search storage   # searches the full service list
+f7k images                                  # lists the mocks
+f7k test sqs                                # tests one mock
 ```
 
 `test` handles one mock at a time. It pulls the image, starts it, tests it, then deletes the container and the image. It keeps an image you already had.
@@ -57,6 +61,6 @@ fakestack test sqs                                # tests one mock
 Each service is one file in `src/services/`, developed on its own `service/<name>` branch.
 
 1. Create `src/services/<name>.js`, using an existing file as the pattern.
-2. Run `fakestack test <name>`.
+2. Run `f7k test <name>`.
 3. Run `npm run readme` to update the table above.
 4. Merge the branch into `main` once the test passes.

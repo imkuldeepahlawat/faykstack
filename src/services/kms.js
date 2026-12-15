@@ -16,6 +16,7 @@ export default {
   title: 'KMS',
   covers: ['kms'],
   image: 'nsmithuk/local-kms:latest',
+  license: 'MIT',
   port: 8080,
   env: (url) => awsEnv(url, 'KMS'),
   probe,

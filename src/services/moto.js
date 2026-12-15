@@ -16,6 +16,7 @@ export default {
   title: 'Moto (many AWS services)',
   covers: ['s3', 'secretsmanager', 'iam'],
   image: 'motoserver/moto:latest',
+  license: 'Apache-2.0',
   port: 5000,
   env: (url) => awsEnv(url),
   probe,

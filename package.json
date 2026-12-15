@@ -1,12 +1,9 @@
 {
-  "name": "fakestack",
+  "name": "faykstack",
   "version": "0.1.0",
   "description": "Run local mocks of AWS, GCP and Azure services from Docker images",
   "type": "module",
   "private": true,
-  "bin": {
-    "fakestack": "src/cli.js"
-  },
   "files": [
     "src",
     "catalog"
@@ -16,5 +13,9 @@
   },
   "scripts": {
     "readme": "node scripts/readme.js"
+  },
+  "bin": {
+    "faykstack": "src/cli.js",
+    "f7k": "src/cli.js"
   }
 }

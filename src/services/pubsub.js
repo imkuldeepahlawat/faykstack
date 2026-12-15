@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { gcloudEmulator, rest } from '../clients.js'
+import { rest } from '../clients.js'
 
 async function probe(url) {
   const api = rest(url)
@@ -15,10 +15,9 @@ export default {
   cloud: 'gcp',
   title: 'Pub/Sub',
   covers: ['pubsub'],
-  image: 'gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators',
-  license: 'Proprietary',
-  port: 8085,
-  command: gcloudEmulator('pubsub', 8085),
+  image: 'floci/floci-gcp:latest',
+  license: 'MIT',
+  port: 4588,
   env: (url) => ({ PUBSUB_EMULATOR_HOST: new URL(url).host }),
   probe,
 }

@@ -11,6 +11,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 |---|---|---|---|---|
 | aws | `acm` | Certificate Manager | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `apigateway` | API Gateway management API | `motoserver/moto:latest` | Apache-2.0 |
+| aws | `athena` | Athena management API | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `cloudformation` | CloudFormation | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `cloudwatch` | CloudWatch | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `cognito-idp` | Cognito user pools | `motoserver/moto:latest` | Apache-2.0 |

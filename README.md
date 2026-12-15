@@ -62,10 +62,16 @@ Many AWS mocks share the Moto image, but each one you start is a separate contai
 
 You need Node.js 20 or later and Docker. Testing the AWS mocks also needs the AWS CLI.
 
+Run it without installing:
+
 ```sh
-git clone https://github.com/imkuldeepahlawat/faykstack.git
-cd faykstack
-npm link
+npx github:imkuldeepahlawat/faykstack images
+```
+
+Or install it:
+
+```sh
+npm install -g github:imkuldeepahlawat/faykstack
 ```
 
 This installs two commands that do the same thing: `faykstack` and the shorter `f7k`.

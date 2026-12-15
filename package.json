@@ -3,7 +3,6 @@
   "version": "0.1.0",
   "description": "Run local mocks of AWS, GCP and Azure services from Docker images",
   "type": "module",
-  "private": true,
   "files": [
     "src",
     "catalog"
@@ -17,5 +16,18 @@
   "bin": {
     "faykstack": "src/cli.js",
     "f7k": "src/cli.js"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imkuldeepahlawat/faykstack.git"
+  },
+  "homepage": "https://github.com/imkuldeepahlawat/faykstack#readme",
+  "keywords": [
+    "aws",
+    "gcp",
+    "azure",
+    "mock",
+    "docker",
+    "emulator"
+  ]
 }

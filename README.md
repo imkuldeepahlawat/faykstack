@@ -47,6 +47,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | azure | `azure-table` | Table Storage | `mcr.microsoft.com/azure-storage/azurite:latest` | MIT |
 | azure | `azurite` | Blob Storage | `mcr.microsoft.com/azure-storage/azurite:latest` | MIT |
 | azure | `cosmos-db` | Cosmos DB (NoSQL) | `floci/floci-az:latest` | MIT |
+| azure | `eventgrid` | Event Grid management API | `floci/floci-az:latest` | MIT |
 | azure | `keyvault` | Key Vault | `floci/floci-az:latest` | MIT |
 | gcp | `bigquery` | BigQuery | `ghcr.io/goccy/bigquery-emulator:latest` | MIT |
 | gcp | `cloudkms` | Cloud KMS | `floci/floci-gcp:latest` | MIT |

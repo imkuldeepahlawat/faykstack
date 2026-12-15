@@ -45,6 +45,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | azure | `azure-queue` | Queue Storage | `mcr.microsoft.com/azure-storage/azurite:latest` | MIT |
 | azure | `azure-table` | Table Storage | `mcr.microsoft.com/azure-storage/azurite:latest` | MIT |
 | azure | `azurite` | Blob Storage | `mcr.microsoft.com/azure-storage/azurite:latest` | MIT |
+| azure | `keyvault` | Key Vault | `floci/floci-az:latest` | MIT |
 | gcp | `bigquery` | BigQuery | `ghcr.io/goccy/bigquery-emulator:latest` | MIT |
 | gcp | `cloudkms` | Cloud KMS | `floci/floci-gcp:latest` | MIT |
 | gcp | `cloudtasks` | Cloud Tasks | `floci/floci-gcp:latest` | MIT |

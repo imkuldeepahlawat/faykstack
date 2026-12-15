@@ -43,6 +43,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | aws | `stepfunctions` | Step Functions | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `sts` | STS | `motoserver/moto:latest` | Apache-2.0 |
 | azure | `appconfiguration` | App Configuration | `floci/floci-az:latest` | MIT |
+| azure | `azure-network` | Virtual Network management API | `floci/floci-az:latest` | MIT |
 | azure | `azure-queue` | Queue Storage | `mcr.microsoft.com/azure-storage/azurite:latest` | MIT |
 | azure | `azure-table` | Table Storage | `mcr.microsoft.com/azure-storage/azurite:latest` | MIT |
 | azure | `azurite` | Blob Storage | `mcr.microsoft.com/azure-storage/azurite:latest` | MIT |

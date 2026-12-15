@@ -11,6 +11,7 @@ Each mock below passed `fakestack test`, which writes data to the running contai
 |---|---|---|---|
 | aws | `dynamodb` | DynamoDB | `amazon/dynamodb-local:latest` |
 | aws | `kms` | KMS | `nsmithuk/local-kms:latest` |
+| aws | `moto` | Moto (many AWS services) | `motoserver/moto:latest` |
 | aws | `sqs` | SQS | `softwaremill/elasticmq-native:latest` |
 | aws | `stepfunctions` | Step Functions | `amazon/aws-stepfunctions-local:latest` |
 <!-- /mocks -->

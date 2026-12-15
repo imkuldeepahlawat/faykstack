@@ -18,6 +18,7 @@ Each mock below passed `fakestack test`, which writes data to the running contai
 | gcp | `firestore` | Firestore | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` |
 | gcp | `pubsub` | Pub/Sub | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` |
 | gcp | `spanner` | Spanner | `gcr.io/cloud-spanner-emulator/emulator:latest` |
+| gcp | `storage` | Cloud Storage | `fsouza/fake-gcs-server:latest` |
 <!-- /mocks -->
 
 [SERVICES.md](SERVICES.md) lists every service the three clouds publish an API definition for. Most of them have no mock yet.

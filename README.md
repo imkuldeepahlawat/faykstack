@@ -22,7 +22,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | gcp | `storage` | Cloud Storage | `fsouza/fake-gcs-server:latest` | BSD-2-Clause |
 <!-- /mocks -->
 
-The project prefers open source images. It uses a proprietary one only where no open source image has passed the tests for that service.
+The project prefers open source images. `moto` is the open source option for DynamoDB. Step Functions, Firestore and Pub/Sub use proprietary images, because no open source image has been tested for them yet.
 
 [SERVICES.md](SERVICES.md) lists every service the three clouds publish an API definition for. Most of them have no mock yet.
 

@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict'
+import dynamodb from './dynamodb.js'
 import { awsCli, awsEnv } from '../clients.js'
 
 async function probe(url) {
+  await dynamodb.probe(url)
   const aws = awsCli(url)
   await aws('s3api', 'create-bucket', '--bucket', 'bucket')
   assert.deepEqual((await aws('s3api', 'list-buckets')).Buckets.map((b) => b.Name), ['bucket'])
@@ -14,7 +16,7 @@ async function probe(url) {
 export default {
   cloud: 'aws',
   title: 'Moto (many AWS services)',
-  covers: ['s3', 'secretsmanager', 'iam'],
+  covers: ['dynamodb', 's3', 'secretsmanager', 'iam'],
   image: 'motoserver/moto:latest',
   license: 'Apache-2.0',
   port: 5000,

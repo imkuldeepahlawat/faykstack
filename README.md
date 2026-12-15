@@ -15,6 +15,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | aws | `cognito-idp` | Cognito user pools | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `dynamodb` | DynamoDB | `amazon/dynamodb-local:latest` | Proprietary |
 | aws | `ec2` | EC2 | `motoserver/moto:latest` | Apache-2.0 |
+| aws | `ecr` | ECR management API | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `events` | EventBridge | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `iam` | IAM | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `kinesis` | Kinesis Data Streams | `motoserver/moto:latest` | Apache-2.0 |

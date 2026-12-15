@@ -14,7 +14,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | aws | `cloudformation` | CloudFormation | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `cloudwatch` | CloudWatch | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `cognito-idp` | Cognito user pools | `motoserver/moto:latest` | Apache-2.0 |
-| aws | `dynamodb` | DynamoDB | `amazon/dynamodb-local:latest` | Proprietary |
+| aws | `dynamodb` | DynamoDB | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `ec2` | EC2 | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `ecr` | ECR management API | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `ecs` | ECS management API | `motoserver/moto:latest` | Apache-2.0 |

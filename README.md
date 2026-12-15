@@ -24,6 +24,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | aws | `elasticache` | ElastiCache management API | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `elbv2` | Elastic Load Balancing management API | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `events` | EventBridge | `motoserver/moto:latest` | Apache-2.0 |
+| aws | `firehose` | Data Firehose | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `glue` | Glue Data Catalog | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `iam` | IAM | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `kinesis` | Kinesis Data Streams | `motoserver/moto:latest` | Apache-2.0 |

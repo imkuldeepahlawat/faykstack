@@ -48,6 +48,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | gcp | `bigquery` | BigQuery | `ghcr.io/goccy/bigquery-emulator:latest` | MIT |
 | gcp | `firestore` | Firestore | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` | Proprietary |
 | gcp | `pubsub` | Pub/Sub | `floci/floci-gcp:latest` | MIT |
+| gcp | `secretmanager` | Secret Manager | `floci/floci-gcp:latest` | MIT |
 | gcp | `spanner` | Spanner | `gcr.io/cloud-spanner-emulator/emulator:latest` | Apache-2.0 |
 | gcp | `storage` | Cloud Storage | `fsouza/fake-gcs-server:latest` | BSD-2-Clause |
 <!-- /mocks -->

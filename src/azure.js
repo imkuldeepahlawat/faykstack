@@ -1,6 +1,7 @@
-// Talks to Azurite, which checks request signatures like real Azure Storage.
+// Clients for the Azure mocks. Azurite checks request signatures like real Azure Storage.
 import assert from 'node:assert/strict'
 import { createHmac } from 'node:crypto'
+import { rest } from './clients.js'
 
 // Azurite's published development account, the same for every install.
 const ACCOUNT = 'devstoreaccount1'
@@ -27,4 +28,12 @@ export const azureStorage = (url, kind) => async (method, path, { query = {}, bo
   const text = await res.text()
   assert.ok(res.ok, `${method} ${path} returned ${res.status}: ${text.slice(0, 300)}`)
   return text
+}
+
+// Creates a resource group, then calls Azure Resource Manager inside it.
+export async function resourceGroup(url) {
+  const api = rest(url, { authorization: 'Bearer test' })
+  const group = '/subscriptions/00000000-0000-0000-0000-000000000001/resourceGroups/group'
+  await api('PUT', `${group}?api-version=2021-04-01`, { location: 'eastus' })
+  return (method, path, version, body) => api(method, `${group}${path}?api-version=${version}`, body)
 }

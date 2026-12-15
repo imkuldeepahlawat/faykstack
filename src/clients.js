@@ -13,10 +13,10 @@ export const awsCli = (url) => async (...args) => {
   return stdout.trim() ? JSON.parse(stdout) : {}
 }
 
-export const rest = (url) => async (method, path, body) => {
+export const rest = (url, extra = {}) => async (method, path, body) => {
   const res = await fetch(url + path, {
     method,
-    headers: body === undefined ? {} : { 'content-type': typeof body === 'string' ? 'text/plain' : 'application/json' },
+    headers: { ...(body !== undefined && { 'content-type': typeof body === 'string' ? 'text/plain' : 'application/json' }), ...extra },
     body: body === undefined || typeof body === 'string' ? body : JSON.stringify(body),
     signal: AbortSignal.timeout(30_000),
   })

@@ -68,9 +68,11 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | gcp | `storage` | Cloud Storage | `fsouza/fake-gcs-server:latest` | BSD-2-Clause |
 <!-- /mocks -->
 
-The project prefers open source images. Firestore and Pub/Sub use Google's proprietary emulators, because no open source image has been tested for them yet.
+The project prefers open source images. Only Firestore uses a proprietary one, Google's own emulator.
 
-Many AWS mocks share the Moto image, but each one you start is a separate container with its own data. Use `f7k start moto` when services need to work together.
+Most mocks run on an open source emulator: [Moto](https://github.com/getmoto/moto) for AWS, and [Floci](https://github.com/floci-io) for GCP and Azure. Mocks that share an image still run as separate containers with their own data. For AWS, use `f7k start moto` when services need to work together.
+
+The Azure addresses that `start` prints, such as `AZURE_KEYVAULT_URL`, are for your own code to read. The Azure SDKs do not pick them up by themselves.
 
 [SERVICES.md](SERVICES.md) lists every service the three clouds publish an API definition for. Most of them have no mock yet.
 

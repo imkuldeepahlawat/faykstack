@@ -9,6 +9,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 <!-- mocks -->
 | Cloud | Mock | Service | Docker image | License |
 |---|---|---|---|---|
+| aws | `acm` | Certificate Manager | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `apigateway` | API Gateway management API | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `cloudformation` | CloudFormation | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `cloudwatch` | CloudWatch | `motoserver/moto:latest` | Apache-2.0 |

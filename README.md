@@ -15,6 +15,7 @@ Each mock below passed `fakestack test`, which writes data to the running contai
 | aws | `sqs` | SQS | `softwaremill/elasticmq-native:latest` |
 | aws | `stepfunctions` | Step Functions | `amazon/aws-stepfunctions-local:latest` |
 | gcp | `bigquery` | BigQuery | `ghcr.io/goccy/bigquery-emulator:latest` |
+| gcp | `firestore` | Firestore | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` |
 | gcp | `pubsub` | Pub/Sub | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` |
 | gcp | `spanner` | Spanner | `gcr.io/cloud-spanner-emulator/emulator:latest` |
 <!-- /mocks -->

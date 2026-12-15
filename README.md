@@ -14,6 +14,7 @@ Each mock below passed `fakestack test`, which writes data to the running contai
 | aws | `moto` | Moto (many AWS services) | `motoserver/moto:latest` |
 | aws | `sqs` | SQS | `softwaremill/elasticmq-native:latest` |
 | aws | `stepfunctions` | Step Functions | `amazon/aws-stepfunctions-local:latest` |
+| gcp | `bigquery` | BigQuery | `ghcr.io/goccy/bigquery-emulator:latest` |
 <!-- /mocks -->
 
 [SERVICES.md](SERVICES.md) lists every service the three clouds publish an API definition for. Most of them have no mock yet.

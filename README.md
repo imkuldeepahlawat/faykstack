@@ -54,6 +54,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | azure | `managed-identity` | Managed Identity management API | `floci/floci-az:latest` | MIT |
 | gcp | `bigquery` | BigQuery | `ghcr.io/goccy/bigquery-emulator:latest` | MIT |
 | gcp | `cloudkms` | Cloud KMS | `floci/floci-gcp:latest` | MIT |
+| gcp | `cloudscheduler` | Cloud Scheduler | `floci/floci-gcp:latest` | MIT |
 | gcp | `cloudtasks` | Cloud Tasks | `floci/floci-gcp:latest` | MIT |
 | gcp | `compute` | Compute Engine management API | `floci/floci-gcp:latest` | MIT |
 | gcp | `dns` | Cloud DNS | `floci/floci-gcp:latest` | MIT |

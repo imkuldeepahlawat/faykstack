@@ -50,6 +50,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | azure | `cosmos-db` | Cosmos DB (NoSQL) | `floci/floci-az:latest` | MIT |
 | azure | `eventgrid` | Event Grid management API | `floci/floci-az:latest` | MIT |
 | azure | `keyvault` | Key Vault | `floci/floci-az:latest` | MIT |
+| azure | `log-analytics` | Log Analytics management API | `floci/floci-az:latest` | MIT |
 | azure | `managed-identity` | Managed Identity management API | `floci/floci-az:latest` | MIT |
 | gcp | `bigquery` | BigQuery | `ghcr.io/goccy/bigquery-emulator:latest` | MIT |
 | gcp | `cloudkms` | Cloud KMS | `floci/floci-gcp:latest` | MIT |

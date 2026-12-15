@@ -12,10 +12,10 @@ async function probe(url) {
 export default {
   cloud: 'aws',
   title: 'DynamoDB',
-  covers: ['dynamodb', 'dynamodbstreams'],
-  image: 'amazon/dynamodb-local:latest',
-  license: 'Proprietary',
-  port: 8000,
+  covers: ['dynamodb'],
+  image: 'motoserver/moto:latest',
+  license: 'Apache-2.0',
+  port: 5000,
   env: (url) => awsEnv(url, 'DYNAMODB'),
   probe,
 }

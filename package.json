@@ -29,5 +29,6 @@
     "mock",
     "docker",
     "emulator"
-  ]
+  ],
+  "private": true
 }

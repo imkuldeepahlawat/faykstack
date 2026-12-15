@@ -47,6 +47,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | azure | `azurite` | Blob Storage | `mcr.microsoft.com/azure-storage/azurite:latest` | MIT |
 | gcp | `bigquery` | BigQuery | `ghcr.io/goccy/bigquery-emulator:latest` | MIT |
 | gcp | `cloudkms` | Cloud KMS | `floci/floci-gcp:latest` | MIT |
+| gcp | `cloudtasks` | Cloud Tasks | `floci/floci-gcp:latest` | MIT |
 | gcp | `firestore` | Firestore | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` | Proprietary |
 | gcp | `logging` | Cloud Logging | `floci/floci-gcp:latest` | MIT |
 | gcp | `monitoring` | Cloud Monitoring | `floci/floci-gcp:latest` | MIT |

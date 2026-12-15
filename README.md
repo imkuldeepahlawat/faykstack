@@ -15,6 +15,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | aws | `iam` | IAM | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `kms` | KMS | `nsmithuk/local-kms:latest` | MIT |
 | aws | `lambda` | Lambda management API | `motoserver/moto:latest` | Apache-2.0 |
+| aws | `logs` | CloudWatch Logs | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `moto` | Moto (many AWS services) | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `rds` | RDS management API | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `s3` | S3 | `motoserver/moto:latest` | Apache-2.0 |

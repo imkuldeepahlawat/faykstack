@@ -49,6 +49,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | gcp | `cloudkms` | Cloud KMS | `floci/floci-gcp:latest` | MIT |
 | gcp | `cloudtasks` | Cloud Tasks | `floci/floci-gcp:latest` | MIT |
 | gcp | `firestore` | Firestore | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` | Proprietary |
+| gcp | `gcp-iam` | IAM | `floci/floci-gcp:latest` | MIT |
 | gcp | `logging` | Cloud Logging | `floci/floci-gcp:latest` | MIT |
 | gcp | `monitoring` | Cloud Monitoring | `floci/floci-gcp:latest` | MIT |
 | gcp | `pubsub` | Pub/Sub | `floci/floci-gcp:latest` | MIT |

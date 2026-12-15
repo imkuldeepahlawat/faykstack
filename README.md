@@ -34,6 +34,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | aws | `ssm` | Systems Manager Parameter Store | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `stepfunctions` | Step Functions | `amazon/aws-stepfunctions-local:latest` | Proprietary |
 | aws | `sts` | STS | `motoserver/moto:latest` | Apache-2.0 |
+| azure | `azure-queue` | Queue Storage | `mcr.microsoft.com/azure-storage/azurite:latest` | MIT |
 | azure | `azurite` | Blob Storage | `mcr.microsoft.com/azure-storage/azurite:latest` | MIT |
 | gcp | `bigquery` | BigQuery | `ghcr.io/goccy/bigquery-emulator:latest` | MIT |
 | gcp | `firestore` | Firestore | `gcr.io/google.com/cloudsdktool/google-cloud-cli:emulators` | Proprietary |

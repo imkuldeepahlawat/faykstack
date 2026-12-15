@@ -1,0 +1,20 @@
+{
+  "name": "fakestack",
+  "version": "0.1.0",
+  "description": "Run local mocks of AWS, GCP and Azure services from Docker images",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "fakestack": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "catalog"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "readme": "node scripts/readme.js"
+  }
+}

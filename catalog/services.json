@@ -1,0 +1,6548 @@
+[
+ {
+  "cloud": "aws",
+  "id": "abuse-signal",
+  "name": "AWS Abuse Signal API",
+  "detail": "3 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "accessanalyzer",
+  "name": "Access Analyzer",
+  "detail": "39 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "account",
+  "name": "AWS Account",
+  "detail": "18 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "account-access",
+  "name": "Account Access",
+  "detail": "11 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "account-access-runtime",
+  "name": "Account Access Runtime",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "acm",
+  "name": "AWS Certificate Manager",
+  "detail": "55 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "acm-pca",
+  "name": "AWS Certificate Manager Private Certificate Authority",
+  "detail": "29 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "agent-discovery",
+  "name": "Agent Discovery",
+  "detail": "1 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "agent-registry",
+  "name": "Agent Registry",
+  "detail": "3 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "agent-registry-control",
+  "name": "Agent Registry Control",
+  "detail": "26 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "aiops",
+  "name": "AWS AI Ops",
+  "detail": "11 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "amp",
+  "name": "Amazon Prometheus Service",
+  "detail": "44 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "amplify",
+  "name": "AWS Amplify",
+  "detail": "37 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "amplifybackend",
+  "name": "AmplifyBackend",
+  "detail": "31 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "amplifygen3",
+  "name": "AWS Amplify Gen 3",
+  "detail": "83 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "amplifyuibuilder",
+  "name": "AWS Amplify UI Builder",
+  "detail": "28 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "apigateway",
+  "name": "Amazon API Gateway",
+  "detail": "124 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "apigatewaymanagementapi",
+  "name": "AmazonApiGatewayManagementApi",
+  "detail": "3 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "apigatewayv2",
+  "name": "AmazonApiGatewayV2",
+  "detail": "103 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "apiportal",
+  "name": "APIPortal",
+  "detail": "46 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "appconfig",
+  "name": "Amazon AppConfig",
+  "detail": "56 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "appconfigcloudextension",
+  "name": "AWS AppConfig Cloud Extension",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "appconfigdata",
+  "name": "AWS AppConfig Data",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "appfabric",
+  "name": "AppFabric",
+  "detail": "26 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "appflow",
+  "name": "Amazon Appflow",
+  "detail": "25 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "appintegrations",
+  "name": "Amazon AppIntegrations Service",
+  "detail": "23 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "application-autoscaling",
+  "name": "Application Auto Scaling",
+  "detail": "14 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "application-insights",
+  "name": "Amazon CloudWatch Application Insights",
+  "detail": "33 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "application-signals",
+  "name": "Amazon CloudWatch Application Signals",
+  "detail": "30 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "applicationcostprofiler",
+  "name": "AWS Application Cost Profiler",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "appmesh",
+  "name": "AWS App Mesh",
+  "detail": "38 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "appmonetization",
+  "name": "AWS App Monetization",
+  "detail": "48 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "apprunner",
+  "name": "AWS App Runner",
+  "detail": "37 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "appstream",
+  "name": "Amazon AppStream",
+  "detail": "90 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "appsync",
+  "name": "AWS AppSync",
+  "detail": "74 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "arc-region-switch",
+  "name": "ARC - Region switch",
+  "detail": "22 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "arc-zonal-shift",
+  "name": "AWS ARC - Zonal Shift",
+  "detail": "15 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "artifact",
+  "name": "AWS Artifact",
+  "detail": "17 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "assurance",
+  "name": "AWS Assurance",
+  "detail": "91 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "athena",
+  "name": "Amazon Athena",
+  "detail": "76 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "auditmanager",
+  "name": "AWS Audit Manager",
+  "detail": "62 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "autoscaling",
+  "name": "Auto Scaling",
+  "detail": "68 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "autoscaling-plans",
+  "name": "AWS Auto Scaling Plans",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "b2bi",
+  "name": "AWS B2B Data Interchange",
+  "detail": "30 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "backup",
+  "name": "AWS Backup",
+  "detail": "116 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "backup-external",
+  "name": "AWS Backup External",
+  "detail": "31 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "backup-gateway",
+  "name": "AWS Backup Gateway",
+  "detail": "25 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "backupsearch",
+  "name": "AWS Backup Search",
+  "detail": "12 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "batch",
+  "name": "AWS Batch",
+  "detail": "48 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bcm-dashboards",
+  "name": "AWS Billing and Cost Management Dashboards",
+  "detail": "15 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bcm-data-exports",
+  "name": "AWS Billing and Cost Management Data Exports",
+  "detail": "12 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bcm-pricing-calculator",
+  "name": "AWS Billing and Cost Management Pricing Calculator",
+  "detail": "37 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bcm-recommended-actions",
+  "name": "AWS Billing and Cost Management Recommended Actions",
+  "detail": "1 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bedrock",
+  "name": "Amazon Bedrock",
+  "detail": "133 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bedrock-agent",
+  "name": "Agents for Amazon Bedrock",
+  "detail": "86 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bedrock-agent-runtime",
+  "name": "Agents for Amazon Bedrock Runtime",
+  "detail": "35 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bedrock-agentcore",
+  "name": "Amazon Bedrock AgentCore",
+  "detail": "82 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bedrock-agentcore-control",
+  "name": "Amazon Bedrock AgentCore Control",
+  "detail": "175 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bedrock-data-automation",
+  "name": "Data Automation for Amazon Bedrock",
+  "detail": "27 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bedrock-data-automation-runtime",
+  "name": "Runtime for Amazon Bedrock Data Automation",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "bedrock-runtime",
+  "name": "Amazon Bedrock Runtime",
+  "detail": "11 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "billing",
+  "name": "AWS Billing",
+  "detail": "34 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "billingconductor",
+  "name": "AWSBillingConductor",
+  "detail": "34 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "braket",
+  "name": "Braket",
+  "detail": "17 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "budgets",
+  "name": "AWS Budgets",
+  "detail": "28 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ce",
+  "name": "AWS Cost Explorer Service",
+  "detail": "47 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "chatbot",
+  "name": "AWS Chatbot",
+  "detail": "34 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "chime",
+  "name": "Amazon Chime",
+  "detail": "62 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "chime-sdk-identity",
+  "name": "Amazon Chime SDK Identity",
+  "detail": "30 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "chime-sdk-media-pipelines",
+  "name": "Amazon Chime SDK Media Pipelines",
+  "detail": "31 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "chime-sdk-meetings",
+  "name": "Amazon Chime SDK Meetings",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "chime-sdk-messaging",
+  "name": "Amazon Chime SDK Messaging",
+  "detail": "51 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "chime-sdk-voice",
+  "name": "Amazon Chime SDK Voice",
+  "detail": "96 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cleanrooms",
+  "name": "AWS Clean Rooms Service",
+  "detail": "103 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cleanroomsml",
+  "name": "AWS Clean Rooms ML",
+  "detail": "59 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloud9",
+  "name": "AWS Cloud9",
+  "detail": "13 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudcontrol",
+  "name": "AWS Cloud Control API",
+  "detail": "8 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "clouddirectory",
+  "name": "Amazon CloudDirectory",
+  "detail": "66 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudextensions",
+  "name": "AWS Cloud Extensions",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudformation",
+  "name": "AWS CloudFormation",
+  "detail": "95 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudfront",
+  "name": "Amazon CloudFront",
+  "detail": "167 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudfront-keyvaluestore",
+  "name": "Amazon CloudFront KeyValueStore",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudhsm",
+  "name": "Amazon CloudHSM",
+  "detail": "20 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudhsmv2",
+  "name": "AWS CloudHSM V2",
+  "detail": "18 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudsearch",
+  "name": "Amazon CloudSearch",
+  "detail": "26 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudsearchdomain",
+  "name": "Amazon CloudSearch Domain",
+  "detail": "3 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudtrail",
+  "name": "AWS CloudTrail",
+  "detail": "60 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudtrail-data",
+  "name": "AWS CloudTrail Data Service",
+  "detail": "1 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudwatch",
+  "name": "Amazon CloudWatch",
+  "detail": "59 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cloudwatchomni",
+  "name": "CloudWatch Omni",
+  "detail": "90 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codeartifact",
+  "name": "CodeArtifact",
+  "detail": "48 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codebuild",
+  "name": "AWS CodeBuild",
+  "detail": "59 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codecatalyst",
+  "name": "Amazon CodeCatalyst",
+  "detail": "38 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codecommit",
+  "name": "AWS CodeCommit",
+  "detail": "80 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codeconnections",
+  "name": "AWS CodeConnections",
+  "detail": "27 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codedeploy",
+  "name": "AWS CodeDeploy",
+  "detail": "47 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codeguru-reviewer",
+  "name": "Amazon CodeGuru Reviewer",
+  "detail": "14 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codeguru-security",
+  "name": "Amazon CodeGuru Security",
+  "detail": "13 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codeguruprofiler",
+  "name": "Amazon CodeGuru Profiler",
+  "detail": "23 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codepipeline",
+  "name": "AWS CodePipeline",
+  "detail": "44 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codestar-connections",
+  "name": "AWS CodeStar connections",
+  "detail": "27 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "codestar-notifications",
+  "name": "AWS CodeStar Notifications",
+  "detail": "13 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cognito-identity",
+  "name": "Amazon Cognito Identity",
+  "detail": "23 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cognito-idp",
+  "name": "Amazon Cognito Identity Provider",
+  "detail": "153 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cognito-sync",
+  "name": "Amazon Cognito Sync",
+  "detail": "17 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "comprehend",
+  "name": "Amazon Comprehend",
+  "detail": "85 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "comprehendmedical",
+  "name": "AWS Comprehend Medical",
+  "detail": "26 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "compute-optimizer",
+  "name": "AWS Compute Optimizer",
+  "detail": "28 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "compute-optimizer-automation",
+  "name": "Compute Optimizer Automation",
+  "detail": "27 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "config",
+  "name": "AWS Config",
+  "detail": "102 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "connect",
+  "name": "Amazon Connect Service",
+  "detail": "405 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "connect-contact-lens",
+  "name": "Amazon Connect Contact Lens",
+  "detail": "1 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "connectcampaigns",
+  "name": "AmazonConnectCampaignService",
+  "detail": "22 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "connectcampaignsv2",
+  "name": "AmazonConnectCampaignServiceV2",
+  "detail": "37 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "connectcases",
+  "name": "Amazon Connect Cases",
+  "detail": "47 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "connecthealth",
+  "name": "Connect Health",
+  "detail": "23 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "connectparticipant",
+  "name": "Amazon Connect Participant Service",
+  "detail": "11 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "connectscheduling",
+  "name": "Amazon Connect Scheduling",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "context",
+  "name": "AWS Context",
+  "detail": "52 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "continuum",
+  "name": "AWS Continuum",
+  "detail": "83 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "controlcatalog",
+  "name": "AWS Control Catalog",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "controltower",
+  "name": "AWS Control Tower",
+  "detail": "28 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cost-optimization-hub",
+  "name": "Cost Optimization Hub",
+  "detail": "8 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "credentialbroker",
+  "name": "AWS IAM CredentialBroker",
+  "detail": "4 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "credentialbroker-control",
+  "name": "AWS IAM CredentialBroker Control",
+  "detail": "13 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "cur",
+  "name": "AWS Cost and Usage Report Service",
+  "detail": "7 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "customer-profiles",
+  "name": "Amazon Connect Customer Profiles",
+  "detail": "124 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "databrew",
+  "name": "AWS Glue DataBrew",
+  "detail": "44 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "dataexchange",
+  "name": "AWS Data Exchange",
+  "detail": "37 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "datapipeline",
+  "name": "AWS Data Pipeline",
+  "detail": "19 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "datasync",
+  "name": "AWS DataSync",
+  "detail": "53 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "datazone",
+  "name": "Amazon DataZone",
+  "detail": "196 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "dax",
+  "name": "Amazon DynamoDB Accelerator (DAX)",
+  "detail": "21 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "deadline",
+  "name": "AWSDeadlineCloud",
+  "detail": "127 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "detective",
+  "name": "Amazon Detective",
+  "detail": "29 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "devicefarm",
+  "name": "AWS Device Farm",
+  "detail": "77 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "devops-agent",
+  "name": "AWS DevOps Agent Service",
+  "detail": "65 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "devops-guru",
+  "name": "Amazon DevOps Guru",
+  "detail": "31 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "directconnect",
+  "name": "AWS Direct Connect",
+  "detail": "73 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "discovery",
+  "name": "AWS Application Discovery Service",
+  "detail": "28 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "dlm",
+  "name": "Amazon Data Lifecycle Manager",
+  "detail": "8 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "dms",
+  "name": "AWS Database Migration Service",
+  "detail": "119 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "docdb",
+  "name": "Amazon DocumentDB with MongoDB compatibility",
+  "detail": "56 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "docdb-elastic",
+  "name": "Amazon DocumentDB Elastic Clusters",
+  "detail": "19 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "drs",
+  "name": "Elastic Disaster Recovery Service",
+  "detail": "70 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ds",
+  "name": "AWS Directory Service",
+  "detail": "80 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ds-data",
+  "name": "AWS Directory Service Data",
+  "detail": "17 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "dsql",
+  "name": "Amazon Aurora DSQL",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "dynamodb",
+  "name": "Amazon DynamoDB",
+  "detail": "62 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "dynamodbstreams",
+  "name": "Amazon DynamoDB Streams",
+  "detail": "4 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ebs",
+  "name": "Amazon Elastic Block Store",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ec2",
+  "name": "Amazon Elastic Compute Cloud",
+  "detail": "867 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ec2-instance-connect",
+  "name": "AWS EC2 Instance Connect",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ecr",
+  "name": "Amazon Elastic Container Registry",
+  "detail": "62 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ecr-public",
+  "name": "Amazon Elastic Container Registry Public",
+  "detail": "42 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ecs",
+  "name": "Amazon EC2 Container Service",
+  "detail": "88 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "efs",
+  "name": "Amazon Elastic File System",
+  "detail": "32 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "eks",
+  "name": "Amazon Elastic Kubernetes Service",
+  "detail": "70 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "eks-auth",
+  "name": "Amazon EKS Auth",
+  "detail": "1 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "elasticache",
+  "name": "Amazon ElastiCache",
+  "detail": "77 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "elasticbeanstalk",
+  "name": "AWS Elastic Beanstalk",
+  "detail": "47 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "elb",
+  "name": "Elastic Load Balancing",
+  "detail": "29 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "elb-proxy",
+  "name": "Elastic Load Balancing for Envoy",
+  "detail": "18 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "elbv2",
+  "name": "Elastic Load Balancing",
+  "detail": "51 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "elementalinference",
+  "name": "AWS Elemental Inference",
+  "detail": "37 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "emr",
+  "name": "Amazon EMR",
+  "detail": "67 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "emr-containers",
+  "name": "Amazon EMR Containers",
+  "detail": "25 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "emr-serverless",
+  "name": "EMR Serverless",
+  "detail": "22 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "endusermessaging",
+  "name": "AWS End User Messaging",
+  "detail": "34 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "entityresolution",
+  "name": "AWS EntityResolution",
+  "detail": "38 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "es",
+  "name": "Amazon Elasticsearch Service",
+  "detail": "52 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "eventbridgev2",
+  "name": "Amazon EventBridgeV2",
+  "detail": "26 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "events",
+  "name": "Amazon EventBridge",
+  "detail": "57 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "evs",
+  "name": "Amazon Elastic VMware Service",
+  "detail": "24 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "firehose",
+  "name": "Amazon Kinesis Firehose",
+  "detail": "12 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "fis",
+  "name": "AWS Fault Injection Simulator",
+  "detail": "26 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "fms",
+  "name": "Firewall Management Service",
+  "detail": "42 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "forecast",
+  "name": "Amazon Forecast Service",
+  "detail": "63 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "forecastquery",
+  "name": "Amazon Forecast Query Service",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "frauddetector",
+  "name": "Amazon Fraud Detector",
+  "detail": "73 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "freetier",
+  "name": "AWS Free Tier",
+  "detail": "5 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "fsx",
+  "name": "Amazon FSx",
+  "detail": "68 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "gamelift",
+  "name": "Amazon GameLift",
+  "detail": "120 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "gameliftstreams",
+  "name": "Amazon GameLift Streams",
+  "detail": "30 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "geo-maps",
+  "name": "Amazon Location Service Maps V2",
+  "detail": "5 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "geo-places",
+  "name": "Amazon Location Service Places V2",
+  "detail": "7 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "geo-routes",
+  "name": "Amazon Location Service Routes V2",
+  "detail": "5 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "glacier",
+  "name": "Amazon Glacier",
+  "detail": "33 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "globalaccelerator",
+  "name": "AWS Global Accelerator",
+  "detail": "56 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "glue",
+  "name": "AWS Glue",
+  "detail": "318 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "grafana",
+  "name": "Amazon Managed Grafana",
+  "detail": "25 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "greengrass",
+  "name": "AWS Greengrass",
+  "detail": "92 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "greengrassv2",
+  "name": "AWS IoT Greengrass V2",
+  "detail": "29 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "groundstation",
+  "name": "AWS Ground Station",
+  "detail": "40 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "guardduty",
+  "name": "Amazon GuardDuty",
+  "detail": "103 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "health",
+  "name": "AWS Health APIs and Notifications",
+  "detail": "27 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "healthlake",
+  "name": "Amazon HealthLake",
+  "detail": "26 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iam",
+  "name": "AWS Identity and Access Management",
+  "detail": "210 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iam-toolbox",
+  "name": "IAM Toolbox (Preview)",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "identitystore",
+  "name": "AWS SSO Identity Store",
+  "detail": "22 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "imagebuilder",
+  "name": "EC2 Image Builder",
+  "detail": "77 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "importexport",
+  "name": "AWS Import/Export",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "inspector",
+  "name": "Amazon Inspector",
+  "detail": "37 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "inspector-scan",
+  "name": "Inspector Scan",
+  "detail": "1 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "inspector2",
+  "name": "Inspector2",
+  "detail": "84 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "interconnect",
+  "name": "Interconnect",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "internetmonitor",
+  "name": "Amazon CloudWatch Internet Monitor",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "invoicing",
+  "name": "AWS Invoicing",
+  "detail": "22 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iot",
+  "name": "AWS IoT",
+  "detail": "272 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iot-data",
+  "name": "AWS IoT Data Plane",
+  "detail": "11 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iot-jobs-data",
+  "name": "AWS IoT Jobs Data Plane",
+  "detail": "5 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iot-managed-integrations",
+  "name": "Managed integrations for AWS IoT Device Management",
+  "detail": "83 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iotdeviceadvisor",
+  "name": "AWS IoT Core Device Advisor",
+  "detail": "14 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iotfleetwise",
+  "name": "AWS IoT FleetWise",
+  "detail": "57 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iotsecuretunneling",
+  "name": "AWS IoT Secure Tunneling",
+  "detail": "8 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iotsitewise",
+  "name": "AWS IoT SiteWise",
+  "detail": "151 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iotthingsgraph",
+  "name": "AWS IoT Things Graph",
+  "detail": "35 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iottwinmaker",
+  "name": "AWS IoT TwinMaker",
+  "detail": "40 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "iotwireless",
+  "name": "AWS IoT Wireless",
+  "detail": "112 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ivs",
+  "name": "Amazon Interactive Video Service",
+  "detail": "46 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ivs-realtime",
+  "name": "Amazon Interactive Video Service RealTime",
+  "detail": "40 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ivschat",
+  "name": "Amazon Interactive Video Service Chat",
+  "detail": "17 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kafka",
+  "name": "Managed Streaming for Kafka",
+  "detail": "73 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kafkaconnect",
+  "name": "Managed Streaming for Kafka Connect",
+  "detail": "21 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kendra",
+  "name": "AWSKendraFrontendService",
+  "detail": "66 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kendra-ranking",
+  "name": "Amazon Kendra Intelligent Ranking",
+  "detail": "9 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "keyspaces",
+  "name": "Amazon Keyspaces",
+  "detail": "19 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "keyspacesstreams",
+  "name": "Amazon Keyspaces Streams",
+  "detail": "4 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kinesis",
+  "name": "Amazon Kinesis",
+  "detail": "57 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kinesis-video-archived-media",
+  "name": "Amazon Kinesis Video Streams Archived Media",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kinesis-video-media",
+  "name": "Amazon Kinesis Video Streams Media",
+  "detail": "1 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kinesis-video-signaling",
+  "name": "Amazon Kinesis Video Signaling Channels",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kinesis-video-webrtc-storage",
+  "name": "Amazon Kinesis Video WebRTC Storage",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kinesisanalytics",
+  "name": "Amazon Kinesis Analytics",
+  "detail": "20 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kinesisanalyticsv2",
+  "name": "Amazon Kinesis Analytics",
+  "detail": "41 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kinesisvideo",
+  "name": "Amazon Kinesis Video Streams",
+  "detail": "32 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "kms",
+  "name": "AWS Key Management Service",
+  "detail": "56 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "lakeformation",
+  "name": "AWS Lake Formation",
+  "detail": "72 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "lambda",
+  "name": "AWS Lambda",
+  "detail": "95 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "lambda-core",
+  "name": "AWS Lambda Core",
+  "detail": "22 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "lambda-microvms",
+  "name": "Lambda MicroVMs",
+  "detail": "24 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "lambda-web",
+  "name": "Lambda Web",
+  "detail": "20 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "launch-wizard",
+  "name": "AWS Launch Wizard",
+  "detail": "15 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "lex-models",
+  "name": "Amazon Lex Model Building Service",
+  "detail": "42 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "lex-runtime",
+  "name": "Amazon Lex Runtime Service",
+  "detail": "5 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "lexv2-models",
+  "name": "Amazon Lex Model Building V2",
+  "detail": "107 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "lexv2-runtime",
+  "name": "Amazon Lex Runtime V2",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "license-manager",
+  "name": "AWS License Manager",
+  "detail": "62 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "license-manager-linux-subscriptions",
+  "name": "AWS License Manager Linux Subscriptions",
+  "detail": "11 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "license-manager-user-subscriptions",
+  "name": "AWS License Manager User Subscriptions",
+  "detail": "17 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "lightsail",
+  "name": "Amazon Lightsail",
+  "detail": "167 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "location",
+  "name": "Amazon Location Service",
+  "detail": "64 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "logs",
+  "name": "Amazon CloudWatch Logs",
+  "detail": "118 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "lookoutequipment",
+  "name": "Amazon Lookout for Equipment",
+  "detail": "49 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "m2",
+  "name": "AWSMainframeModernization",
+  "detail": "37 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "machinelearning",
+  "name": "Amazon Machine Learning",
+  "detail": "28 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "macie2",
+  "name": "Amazon Macie 2",
+  "detail": "81 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mailmanager",
+  "name": "MailManager",
+  "detail": "60 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "managedblockchain",
+  "name": "Amazon Managed Blockchain",
+  "detail": "27 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "managedblockchain-query",
+  "name": "Amazon Managed Blockchain Query",
+  "detail": "9 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "marketplace-agreement",
+  "name": "AWS Marketplace Agreement Service",
+  "detail": "36 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "marketplace-catalog",
+  "name": "AWS Marketplace Catalog Service",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "marketplace-deployment",
+  "name": "AWS Marketplace Deployment Service",
+  "detail": "8 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "marketplace-discovery",
+  "name": "AWS Marketplace Discovery",
+  "detail": "10 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "marketplace-entitlement",
+  "name": "AWS Marketplace Entitlement Service",
+  "detail": "1 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "marketplace-reporting",
+  "name": "AWS Marketplace Reporting Service",
+  "detail": "8 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "marketplacecommerceanalytics",
+  "name": "AWS Marketplace Commerce Analytics",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mediaconnect",
+  "name": "AWS MediaConnect",
+  "detail": "96 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mediaconvert",
+  "name": "AWS Elemental MediaConvert",
+  "detail": "34 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "medialive",
+  "name": "AWS Elemental MediaLive",
+  "detail": "123 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mediapackage",
+  "name": "AWS Elemental MediaPackage",
+  "detail": "19 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mediapackage-vod",
+  "name": "AWS Elemental MediaPackage VOD",
+  "detail": "17 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mediapackagev2",
+  "name": "AWS Elemental MediaPackage v2",
+  "detail": "30 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mediastore",
+  "name": "AWS Elemental MediaStore",
+  "detail": "21 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mediastore-data",
+  "name": "AWS Elemental MediaStore Data Plane",
+  "detail": "5 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mediatailor",
+  "name": "AWS MediaTailor",
+  "detail": "48 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "medical-imaging",
+  "name": "AWS Health Imaging",
+  "detail": "18 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "memorydb",
+  "name": "Amazon MemoryDB",
+  "detail": "45 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "meteringmarketplace",
+  "name": "AWSMarketplace Metering",
+  "detail": "4 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mgh",
+  "name": "AWS Migration Hub",
+  "detail": "21 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mgn",
+  "name": "Application Migration Service",
+  "detail": "106 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "migration-hub-refactor-spaces",
+  "name": "AWS Migration Hub Refactor Spaces",
+  "detail": "24 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "migrationhub-config",
+  "name": "AWS Migration Hub Config",
+  "detail": "4 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "migrationhuborchestrator",
+  "name": "AWS Migration Hub Orchestrator",
+  "detail": "31 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "migrationhubstrategy",
+  "name": "Migration Hub Strategy Recommendations",
+  "detail": "22 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mpa",
+  "name": "AWS Multi-party Approval",
+  "detail": "22 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mq",
+  "name": "AmazonMQ",
+  "detail": "25 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mturk",
+  "name": "Amazon Mechanical Turk",
+  "detail": "39 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mwaa",
+  "name": "AmazonMWAA",
+  "detail": "12 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "mwaa-serverless",
+  "name": "AmazonMWAAServerless",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "neptune",
+  "name": "Amazon Neptune",
+  "detail": "71 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "neptune-graph",
+  "name": "Amazon Neptune Graph",
+  "detail": "34 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "neptunedata",
+  "name": "Amazon NeptuneData",
+  "detail": "48 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "network-firewall",
+  "name": "AWS Network Firewall",
+  "detail": "72 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "network-security-manager",
+  "name": "AWS Network Security Manager Customer API",
+  "detail": "48 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "networkflowmonitor",
+  "name": "Network Flow Monitor",
+  "detail": "35 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "networkmanager",
+  "name": "AWS Network Manager",
+  "detail": "132 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "networkmonitor",
+  "name": "Amazon CloudWatch Network Monitor",
+  "detail": "12 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "notifications",
+  "name": "AWS User Notifications",
+  "detail": "40 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "notificationscontacts",
+  "name": "AWS User Notifications Contacts",
+  "detail": "9 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "nova-act",
+  "name": "Nova Act Service",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "oam",
+  "name": "CloudWatch Observability Access Manager",
+  "detail": "15 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "observabilityadmin",
+  "name": "CloudWatch Observability Admin Service",
+  "detail": "58 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "odb",
+  "name": "odb",
+  "detail": "88 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "omics",
+  "name": "Amazon Omics",
+  "detail": "107 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "opensearch",
+  "name": "Amazon OpenSearch Service",
+  "detail": "111 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "opensearchmemory",
+  "name": "Amazon OpenSearch Memory",
+  "detail": "20 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "opensearchserverless",
+  "name": "OpenSearch Service Serverless",
+  "detail": "54 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "organizations",
+  "name": "AWS Organizations",
+  "detail": "64 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "osis",
+  "name": "Amazon OpenSearch Ingestion",
+  "detail": "22 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "outposts",
+  "name": "AWS Outposts",
+  "detail": "45 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "partnercentral-account",
+  "name": "Partner Central Account API",
+  "detail": "61 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "partnercentral-analytics",
+  "name": "Partner Central Analytics API",
+  "detail": "7 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "partnercentral-benefits",
+  "name": "Partner Central Benefits API",
+  "detail": "17 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "partnercentral-channel",
+  "name": "Partner Central Channel API",
+  "detail": "21 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "partnercentral-marketing",
+  "name": "Partner Central Marketing API",
+  "detail": "23 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "partnercentral-revenue-measurement",
+  "name": "Partner Central Revenue Measurement API",
+  "detail": "19 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "partnercentral-selling",
+  "name": "Partner Central Selling API",
+  "detail": "63 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "payment-cryptography",
+  "name": "Payment Cryptography Control Plane",
+  "detail": "32 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "payment-cryptography-data",
+  "name": "Payment Cryptography Data Plane",
+  "detail": "15 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "payments",
+  "name": "AWS Payments",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "pca-connector-ad",
+  "name": "PcaConnectorAd",
+  "detail": "25 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "pca-connector-scep",
+  "name": "Private CA Connector for SCEP",
+  "detail": "12 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "pcs",
+  "name": "AWS Parallel Computing Service",
+  "detail": "19 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "personalize",
+  "name": "Amazon Personalize",
+  "detail": "71 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "personalize-events",
+  "name": "Amazon Personalize Events",
+  "detail": "5 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "personalize-runtime",
+  "name": "Amazon Personalize Runtime",
+  "detail": "3 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "pi",
+  "name": "AWS Performance Insights",
+  "detail": "14 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "pinpoint",
+  "name": "Amazon Pinpoint",
+  "detail": "122 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "pinpoint-email",
+  "name": "Amazon Pinpoint Email Service",
+  "detail": "42 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "pinpoint-sms-voice",
+  "name": "Amazon Pinpoint SMS and Voice Service",
+  "detail": "8 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "pinpoint-sms-voice-v2",
+  "name": "Amazon Pinpoint SMS Voice V2",
+  "detail": "110 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "pipes",
+  "name": "Amazon EventBridge Pipes",
+  "detail": "10 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "polly",
+  "name": "Amazon Polly",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "pricing",
+  "name": "AWS Price List Service",
+  "detail": "5 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "pricing-plan-manager",
+  "name": "PricingPlanManager",
+  "detail": "9 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "proton",
+  "name": "AWS Proton",
+  "detail": "87 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "qapps",
+  "name": "QApps",
+  "detail": "35 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "qbusiness",
+  "name": "QBusiness",
+  "detail": "83 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "qconnect",
+  "name": "Amazon Q Connect",
+  "detail": "96 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "quicksight",
+  "name": "Amazon QuickSight",
+  "detail": "327 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ram",
+  "name": "AWS Resource Access Manager",
+  "detail": "36 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "rbin",
+  "name": "Amazon Recycle Bin",
+  "detail": "10 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "rds",
+  "name": "Amazon Relational Database Service",
+  "detail": "193 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "rds-data",
+  "name": "AWS RDS DataService",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "redshift",
+  "name": "Amazon Redshift",
+  "detail": "146 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "redshift-data",
+  "name": "Redshift Data API Service",
+  "detail": "12 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "redshift-serverless",
+  "name": "Redshift Serverless",
+  "detail": "70 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "rekognition",
+  "name": "Amazon Rekognition",
+  "detail": "75 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "repostspace",
+  "name": "AWS re:Post Private",
+  "detail": "19 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "resiliencehub",
+  "name": "AWS Resilience Hub",
+  "detail": "63 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "resiliencehubv2",
+  "name": "AWS Resilience Hub V2",
+  "detail": "82 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "resource-explorer-2",
+  "name": "AWS Resource Explorer",
+  "detail": "32 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "resource-groups",
+  "name": "AWS Resource Groups",
+  "detail": "23 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "resourcegroupstaggingapi",
+  "name": "AWS Resource Groups Tagging API",
+  "detail": "9 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "rolesanywhere",
+  "name": "IAM Roles Anywhere",
+  "detail": "30 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "route53",
+  "name": "Amazon Route 53",
+  "detail": "83 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "route53-recovery-cluster",
+  "name": "Route53 Recovery Cluster",
+  "detail": "4 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "route53-recovery-control-config",
+  "name": "AWS Route53 Recovery Control Config",
+  "detail": "25 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "route53-recovery-readiness",
+  "name": "AWS Route53 Recovery Readiness",
+  "detail": "32 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "route53domains",
+  "name": "Amazon Route 53 Domains",
+  "detail": "36 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "route53globalresolver",
+  "name": "Amazon Route 53 Global Resolver",
+  "detail": "53 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "route53profiles",
+  "name": "Route 53 Profiles",
+  "detail": "17 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "route53resolver",
+  "name": "Amazon Route 53 Resolver",
+  "detail": "73 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "rtbfabric",
+  "name": "RTBFabric",
+  "detail": "43 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "rum",
+  "name": "CloudWatch RUM",
+  "detail": "20 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "s3",
+  "name": "Amazon Simple Storage Service",
+  "detail": "119 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "s3control",
+  "name": "AWS S3 Control",
+  "detail": "97 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "s3files",
+  "name": "Amazon S3 Files",
+  "detail": "22 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "s3outposts",
+  "name": "Amazon S3 on Outposts",
+  "detail": "5 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "s3tables",
+  "name": "Amazon S3 Tables",
+  "detail": "64 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "s3vectors",
+  "name": "Amazon S3 Vectors",
+  "detail": "24 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sagemaker",
+  "name": "Amazon SageMaker Service",
+  "detail": "454 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sagemaker-a2i-runtime",
+  "name": "Amazon Augmented AI Runtime",
+  "detail": "5 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sagemaker-edge",
+  "name": "Amazon Sagemaker Edge Manager",
+  "detail": "3 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sagemaker-featurestore-runtime",
+  "name": "Amazon SageMaker Feature Store Runtime",
+  "detail": "7 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sagemaker-gateway-runtime",
+  "name": "Amazon SageMaker Gateway Runtime",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sagemaker-geospatial",
+  "name": "Amazon SageMaker geospatial capabilities",
+  "detail": "19 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sagemaker-inference-router-runtime",
+  "name": "Amazon SageMaker Inference Router Runtime",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sagemaker-metrics",
+  "name": "Amazon SageMaker Metrics Service",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sagemaker-runtime",
+  "name": "Amazon SageMaker Runtime",
+  "detail": "3 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sagemakerjobruntime",
+  "name": "Sagemaker Job Runtime Service",
+  "detail": "4 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sagemakertrainingsessionruntime",
+  "name": "SageMaker Training Session Runtime",
+  "detail": "6 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "savingsplans",
+  "name": "AWS Savings Plans",
+  "detail": "10 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "scheduler",
+  "name": "Amazon EventBridge Scheduler",
+  "detail": "12 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "schemas",
+  "name": "Schemas",
+  "detail": "31 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sdb",
+  "name": "Amazon SimpleDB",
+  "detail": "10 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "secretsmanager",
+  "name": "AWS Secrets Manager",
+  "detail": "26 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "security-ir",
+  "name": "Security Incident Response",
+  "detail": "25 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "securityagent",
+  "name": "AWS Security Agent",
+  "detail": "97 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "securityhub",
+  "name": "AWS SecurityHub",
+  "detail": "126 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "securitylake",
+  "name": "Amazon Security Lake",
+  "detail": "31 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "serverlessrepo",
+  "name": "AWSServerlessApplicationRepository",
+  "detail": "14 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "service-quotas",
+  "name": "Service Quotas",
+  "detail": "26 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "servicecatalog",
+  "name": "AWS Service Catalog",
+  "detail": "90 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "servicecatalog-appregistry",
+  "name": "AWS Service Catalog App Registry",
+  "detail": "24 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "servicediscovery",
+  "name": "AWS Cloud Map",
+  "detail": "30 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ses",
+  "name": "Amazon Simple Email Service",
+  "detail": "71 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sesv2",
+  "name": "Amazon Simple Email Service",
+  "detail": "117 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "shield",
+  "name": "AWS Shield",
+  "detail": "36 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "signer",
+  "name": "AWS Signer",
+  "detail": "19 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "signer-data",
+  "name": "AWS Signer Data Plane",
+  "detail": "1 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "signin",
+  "name": "AWS Sign-In Service",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "simpledbv2",
+  "name": "Amazon SimpleDB v2",
+  "detail": "3 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sms-voice",
+  "name": "Amazon Pinpoint SMS and Voice Service",
+  "detail": "8 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "snow-device-management",
+  "name": "AWS Snow Device Management",
+  "detail": "13 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "snowball",
+  "name": "Amazon Import/Export Snowball",
+  "detail": "27 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sns",
+  "name": "Amazon Simple Notification Service",
+  "detail": "42 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "socialmessaging",
+  "name": "AWS End User Messaging Social",
+  "detail": "41 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sqs",
+  "name": "Amazon Simple Queue Service",
+  "detail": "23 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ssm",
+  "name": "Amazon Simple Systems Manager (SSM)",
+  "detail": "154 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ssm-contacts",
+  "name": "AWS Systems Manager Incident Manager Contacts",
+  "detail": "39 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ssm-guiconnect",
+  "name": "AWS SSM-GUIConnect",
+  "detail": "3 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ssm-incidents",
+  "name": "AWS Systems Manager Incident Manager",
+  "detail": "31 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ssm-quicksetup",
+  "name": "AWS Systems Manager QuickSetup",
+  "detail": "14 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "ssm-sap",
+  "name": "AWS Systems Manager for SAP",
+  "detail": "27 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sso",
+  "name": "AWS Single Sign-On",
+  "detail": "4 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sso-admin",
+  "name": "AWS Single Sign-On Admin",
+  "detail": "79 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sso-oidc",
+  "name": "AWS SSO OIDC",
+  "detail": "4 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "startups",
+  "name": "Startups",
+  "detail": "1 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "stepfunctions",
+  "name": "AWS Step Functions",
+  "detail": "37 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "storagegateway",
+  "name": "AWS Storage Gateway",
+  "detail": "97 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sts",
+  "name": "AWS Security Token Service",
+  "detail": "15 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "supplychain",
+  "name": "AWS Supply Chain",
+  "detail": "30 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "support",
+  "name": "AWS Support",
+  "detail": "20 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "support-app",
+  "name": "AWS Support App",
+  "detail": "10 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "supportauthz",
+  "name": "SupportAuthZ",
+  "detail": "11 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "sustainability",
+  "name": "AWS Sustainability",
+  "detail": "4 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "swf",
+  "name": "Amazon Simple Workflow Service",
+  "detail": "39 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "synthetics",
+  "name": "Synthetics",
+  "detail": "22 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "taxsettings",
+  "name": "Tax Settings",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "textract",
+  "name": "Amazon Textract",
+  "detail": "38 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "timestream-influxdb",
+  "name": "Timestream InfluxDB",
+  "detail": "24 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "timestream-query",
+  "name": "Amazon Timestream Query",
+  "detail": "15 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "timestream-write",
+  "name": "Amazon Timestream Write",
+  "detail": "19 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "transcribe",
+  "name": "Amazon Transcribe Service",
+  "detail": "45 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "transfer",
+  "name": "AWS Transfer Family",
+  "detail": "71 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "translate",
+  "name": "Amazon Translate",
+  "detail": "19 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "trustedadvisor",
+  "name": "TrustedAdvisor Public API",
+  "detail": "12 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "uxc",
+  "name": "AWS User Experience Customization",
+  "detail": "3 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "verifiedpermissions",
+  "name": "Amazon Verified Permissions",
+  "detail": "34 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "voice-id",
+  "name": "Amazon Voice ID",
+  "detail": "29 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "vpc-lattice",
+  "name": "Amazon VPC Lattice",
+  "detail": "73 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "waf",
+  "name": "AWS WAF",
+  "detail": "77 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "waf-regional",
+  "name": "AWS WAF Regional",
+  "detail": "81 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "wafv2",
+  "name": "AWS WAFV2",
+  "detail": "64 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "wellarchitected",
+  "name": "AWS Well-Architected Tool",
+  "detail": "112 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "wickr",
+  "name": "AWS Wickr Admin API",
+  "detail": "52 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "wisdom",
+  "name": "Amazon Connect Wisdom Service",
+  "detail": "41 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "workdocs",
+  "name": "Amazon WorkDocs",
+  "detail": "44 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "workmail",
+  "name": "Amazon WorkMail",
+  "detail": "92 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "workmailmessageflow",
+  "name": "Amazon WorkMail Message Flow",
+  "detail": "2 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "workspaces",
+  "name": "Amazon WorkSpaces",
+  "detail": "128 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "workspaces-instances",
+  "name": "Amazon Workspaces Instances",
+  "detail": "14 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "workspaces-thin-client",
+  "name": "Amazon WorkSpaces Thin Client",
+  "detail": "16 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "workspaces-web",
+  "name": "Amazon WorkSpaces Web",
+  "detail": "75 operations"
+ },
+ {
+  "cloud": "aws",
+  "id": "xray",
+  "name": "AWS X-Ray",
+  "detail": "38 operations"
+ },
+ {
+  "cloud": "gcp",
+  "id": "abusiveexperiencereport",
+  "name": "Abusive Experience Report API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "acceleratedmobilepageurl",
+  "name": "Accelerated Mobile Pages (AMP) URL API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "accessapproval",
+  "name": "Access Approval API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "accesscontextmanager",
+  "name": "Access Context Manager API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "addressvalidation",
+  "name": "Address Validation API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "adexchangebuyer2",
+  "name": "Ad Exchange Buyer API II",
+  "detail": "v2beta1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "adexperiencereport",
+  "name": "Ad Experience Report API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "admin",
+  "name": "Admin SDK API",
+  "detail": "reports_v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "admob",
+  "name": "AdMob API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "adsense",
+  "name": "AdSense Management API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "adsenseplatform",
+  "name": "AdSense Platform API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "advisorynotifications",
+  "name": "Advisory Notifications API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "agenciesandbrands",
+  "name": "Agencies and Brands API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "agentidentity",
+  "name": "Agent Identity API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "agentidentitycredentials",
+  "name": "Agent Identity Credentials API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "agentregistry",
+  "name": "Agent Registry API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "aiplatform",
+  "name": "Agent Platform API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "airquality",
+  "name": "Air Quality API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "alertcenter",
+  "name": "Google Workspace Alert Center API",
+  "detail": "v1beta1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "alloydb",
+  "name": "AlloyDB API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "analyticsadmin",
+  "name": "Google Analytics Admin API",
+  "detail": "v1beta"
+ },
+ {
+  "cloud": "gcp",
+  "id": "analyticsdata",
+  "name": "Google Analytics Data API",
+  "detail": "v1beta"
+ },
+ {
+  "cloud": "gcp",
+  "id": "analyticshub",
+  "name": "Analytics Hub API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "androiddeveloperidstatus",
+  "name": "Android Developer ID Status API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "androiddeviceprovisioning",
+  "name": "Android Device Provisioning Partner API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "androidenterprise",
+  "name": "Google Play EMM API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "androidmanagement",
+  "name": "Android Management API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "androidpublisher",
+  "name": "Google Play Android Developer API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "apigateway",
+  "name": "API Gateway API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "apigee",
+  "name": "Apigee API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "apihub",
+  "name": "API hub API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "apikeys",
+  "name": "API Keys API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "apim",
+  "name": "API Management API",
+  "detail": "v1alpha"
+ },
+ {
+  "cloud": "gcp",
+  "id": "appengine",
+  "name": "App Engine Admin API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "apphub",
+  "name": "App Hub API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "appsmarket",
+  "name": "Google Workspace Marketplace API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "areainsights",
+  "name": "Places Aggregate API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "artifactregistry",
+  "name": "Artifact Registry API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "assuredworkloads",
+  "name": "Assured Workloads API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "auditmanager",
+  "name": "Audit Manager API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "authorizedbuyersmarketplace",
+  "name": "Authorized Buyers Marketplace API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "backupdr",
+  "name": "Backup and DR Service API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "baremetalsolution",
+  "name": "Bare Metal Solution API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "batch",
+  "name": "Batch API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "beyondcorp",
+  "name": "BeyondCorp API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "biglake",
+  "name": "Lakehouse API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "bigquery",
+  "name": "BigQuery API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "bigqueryconnection",
+  "name": "BigQuery Connection API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "bigquerydatapolicy",
+  "name": "BigQuery Data Policy API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "bigquerydatatransfer",
+  "name": "BigQuery Data Transfer API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "bigqueryreservation",
+  "name": "BigQuery Reservation API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "bigtableadmin",
+  "name": "Cloud Bigtable Admin API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "billingbudgets",
+  "name": "Cloud Billing Budget API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "binaryauthorization",
+  "name": "Binary Authorization API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "blockchainnodeengine",
+  "name": "Blockchain Node Engine API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "blogger",
+  "name": "Blogger API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "books",
+  "name": "Books API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "businessprofileperformance",
+  "name": "Business Profile Performance API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "calendar",
+  "name": "Google Calendar API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "certificatemanager",
+  "name": "Certificate Manager API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "ces",
+  "name": "Gemini Enterprise for Customer Experience API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "chat",
+  "name": "Google Chat API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "checks",
+  "name": "Checks API",
+  "detail": "v1alpha"
+ },
+ {
+  "cloud": "gcp",
+  "id": "chromemanagement",
+  "name": "Chrome Management API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "chromepolicy",
+  "name": "Chrome Policy API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "chromeuxreport",
+  "name": "Chrome UX Report API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "chromewebstore",
+  "name": "Chrome Web Store API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "civicinfo",
+  "name": "Google Civic Information API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "classroom",
+  "name": "Google Classroom API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudasset",
+  "name": "Cloud Asset API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudbilling",
+  "name": "Cloud Billing API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudbuild",
+  "name": "Cloud Build API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudchannel",
+  "name": "Cloud Channel API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudcommerceprocurement",
+  "name": "Cloud Commerce Partner Procurement API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudcontrolspartner",
+  "name": "Cloud Controls Partner API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "clouddeploy",
+  "name": "Cloud Deploy API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "clouderrorreporting",
+  "name": "Error Reporting API",
+  "detail": "v1beta1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudfunctions",
+  "name": "Cloud Functions API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudidentity",
+  "name": "Cloud Identity API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudkms",
+  "name": "Cloud Key Management Service (KMS) API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudlocationfinder",
+  "name": "Cloud Location Finder API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudnumberregistry",
+  "name": "Cloud Number Registry API",
+  "detail": "v1alpha"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudproductregistry",
+  "name": "Cloud Product Registry API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudprofiler",
+  "name": "Cloud Profiler API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudresourcemanager",
+  "name": "Cloud Resource Manager API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudscheduler",
+  "name": "Cloud Scheduler API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudsearch",
+  "name": "Cloud Search API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudshell",
+  "name": "Cloud Shell API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudsupport",
+  "name": "Google Cloud Support API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudtasks",
+  "name": "Cloud Tasks API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "cloudtrace",
+  "name": "Cloud Trace API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "colaboratory",
+  "name": "Colab API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "composer",
+  "name": "Cloud Composer API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "compute",
+  "name": "Compute Engine API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "config",
+  "name": "Infrastructure Manager API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "connectors",
+  "name": "Connectors API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "contactcenteraiplatform",
+  "name": "Contact Center AI Platform API",
+  "detail": "v1alpha1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "contactcenterinsights",
+  "name": "Contact Center AI Insights API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "container",
+  "name": "Kubernetes Engine API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "containeranalysis",
+  "name": "Container Analysis API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "contentwarehouse",
+  "name": "Document AI Warehouse API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "css",
+  "name": "CSS API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "curationpartners",
+  "name": "Curation Partners API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "customsearch",
+  "name": "Custom Search API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "databasecenter",
+  "name": "Database Center API",
+  "detail": "v1beta"
+ },
+ {
+  "cloud": "gcp",
+  "id": "datacatalog",
+  "name": "Google Cloud Data Catalog API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "dataflow",
+  "name": "Dataflow API",
+  "detail": "v1b3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "dataform",
+  "name": "Dataform API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "datafusion",
+  "name": "Cloud Data Fusion API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "datalabeling",
+  "name": "Data Labeling API",
+  "detail": "v1beta1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "datalineage",
+  "name": "Data Lineage API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "datamanager",
+  "name": "Data Manager API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "datamigration",
+  "name": "Database Migration API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "datapipelines",
+  "name": "Data pipelines API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "dataplex",
+  "name": "Cloud Dataplex API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "dataportability",
+  "name": "Data Portability API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "dataproc",
+  "name": "Cloud Dataproc API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "datastore",
+  "name": "Cloud Datastore API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "datastream",
+  "name": "Datastream API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "deepreview",
+  "name": "Deep Review API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "deploymentmanager",
+  "name": "Cloud Deployment Manager V2 API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "developerconnect",
+  "name": "Developer Connect API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "developerknowledge",
+  "name": "Developer Knowledge API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "devicerun",
+  "name": "Device Run API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "dfareporting",
+  "name": "Campaign Manager 360 API",
+  "detail": "v5"
+ },
+ {
+  "cloud": "gcp",
+  "id": "dialogflow",
+  "name": "Dialogflow API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "digitalassetlinks",
+  "name": "Digital Asset Links API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "discovery",
+  "name": "API Discovery Service",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "discoveryengine",
+  "name": "Discovery Engine API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "displayvideo",
+  "name": "Display & Video 360 API",
+  "detail": "v5"
+ },
+ {
+  "cloud": "gcp",
+  "id": "dlp",
+  "name": "Sensitive Data Protection (DLP)",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "dns",
+  "name": "Cloud DNS API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "docs",
+  "name": "Google Docs API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "documentai",
+  "name": "Cloud Document AI API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "domains",
+  "name": "Cloud Domains API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "doubleclickbidmanager",
+  "name": "DoubleClick Bid Manager API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "doubleclicksearch",
+  "name": "Search Ads 360 API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "drive",
+  "name": "Drive API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "driveactivity",
+  "name": "Drive Activity API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "drivelabels",
+  "name": "Drive Labels API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "essentialcontacts",
+  "name": "Essential Contacts API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "eventarc",
+  "name": "Eventarc API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "factchecktools",
+  "name": "Fact Check Tools API",
+  "detail": "v1alpha1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "fcm",
+  "name": "Firebase Cloud Messaging API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "fcmdata",
+  "name": "Firebase Cloud Messaging Data API",
+  "detail": "v1beta1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "file",
+  "name": "Cloud Filestore API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebase",
+  "name": "Firebase Management API",
+  "detail": "v1beta1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebaseappcheck",
+  "name": "Firebase App Check API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebaseappdistribution",
+  "name": "Firebase App Distribution API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebaseapphosting",
+  "name": "Firebase App Hosting API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebasecrashlytics",
+  "name": "Firebase Crashlytics API",
+  "detail": "v1alpha"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebasedatabase",
+  "name": "Firebase Realtime Database Management API",
+  "detail": "v1beta"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebasedataconnect",
+  "name": "Firebase SQL Connect API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebasedynamiclinks",
+  "name": "Firebase Dynamic Links API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebasehosting",
+  "name": "Firebase Hosting API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebaseml",
+  "name": "Firebase ML API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebaserules",
+  "name": "Firebase Rules API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firebasestorage",
+  "name": "Cloud Storage for Firebase API",
+  "detail": "v1beta"
+ },
+ {
+  "cloud": "gcp",
+  "id": "firestore",
+  "name": "Cloud Firestore API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "fitness",
+  "name": "Fitness API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "forms",
+  "name": "Google Forms API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "ftp",
+  "name": "Cloud FTP API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "games",
+  "name": "Google Play Games Services API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "gamesConfiguration",
+  "name": "Google Play Games Services Publishing API",
+  "detail": "v1configuration"
+ },
+ {
+  "cloud": "gcp",
+  "id": "gamesManagement",
+  "name": "Google Play Games Services Management API",
+  "detail": "v1management"
+ },
+ {
+  "cloud": "gcp",
+  "id": "gkebackup",
+  "name": "Backup for GKE API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "gkehub",
+  "name": "GKE Hub API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "gkeonprem",
+  "name": "GKE On-Prem API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "gmail",
+  "name": "Gmail API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "gmailpostmastertools",
+  "name": "Gmail Postmaster Tools API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "groupsmigration",
+  "name": "Groups Migration API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "groupssettings",
+  "name": "Groups Settings API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "health",
+  "name": "Google Health API",
+  "detail": "v4"
+ },
+ {
+  "cloud": "gcp",
+  "id": "healthcare",
+  "name": "Cloud Healthcare API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "homegraph",
+  "name": "HomeGraph API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "hypercomputecluster",
+  "name": "Cluster Director API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "iam",
+  "name": "Identity and Access Management (IAM) API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "iamcredentials",
+  "name": "IAM Service Account Credentials API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "iap",
+  "name": "Cloud Identity-Aware Proxy API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "identitytoolkit",
+  "name": "Identity Toolkit API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "ids",
+  "name": "Cloud IDS API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "indexing",
+  "name": "Web Search Indexing API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "integrations",
+  "name": "Application Integration API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "jobs",
+  "name": "Cloud Talent Solution API",
+  "detail": "v4"
+ },
+ {
+  "cloud": "gcp",
+  "id": "keep",
+  "name": "Google Keep API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "kgsearch",
+  "name": "Knowledge Graph Search API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "kmsinventory",
+  "name": "KMS Inventory API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "language",
+  "name": "Cloud Natural Language API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "libraryagent",
+  "name": "Library Agent API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "licensing",
+  "name": "Enterprise License Manager API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "localservices",
+  "name": "Local Services API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "logging",
+  "name": "Cloud Logging API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "looker",
+  "name": "Looker (Google Cloud core) API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "managedidentities",
+  "name": "Managed Service for Microsoft Active Directory API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "managedkafka",
+  "name": "Managed Service for Apache Kafka API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "manufacturers",
+  "name": "Manufacturer Center API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "marketingplatformadmin",
+  "name": "Google Marketing Platform Admin API",
+  "detail": "v1alpha"
+ },
+ {
+  "cloud": "gcp",
+  "id": "meet",
+  "name": "Google Meet API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "memcache",
+  "name": "Cloud Memorystore for Memcached API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "merchantapi",
+  "name": "Merchant API",
+  "detail": "reports_v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "metastore",
+  "name": "Dataproc Metastore API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "migrationcenter",
+  "name": "Migration Center API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "ml",
+  "name": "AI Platform Training & Prediction API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "monitoring",
+  "name": "Cloud Monitoring API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "mybusinessaccountmanagement",
+  "name": "My Business Account Management API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "mybusinessbusinessinformation",
+  "name": "My Business Business Information API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "mybusinesslodging",
+  "name": "My Business Lodging API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "mybusinessnotifications",
+  "name": "My Business Notifications API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "mybusinessplaceactions",
+  "name": "My Business Place Actions API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "mybusinessqanda",
+  "name": "My Business Q&A API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "mybusinessverifications",
+  "name": "My Business Verifications API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "netapp",
+  "name": "NetApp API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "networkconnectivity",
+  "name": "Network Connectivity API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "networkmanagement",
+  "name": "Network Management API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "networksecurity",
+  "name": "Network Security API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "networkservices",
+  "name": "Network Services API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "notebooks",
+  "name": "Notebooks API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "oauth2",
+  "name": "Google OAuth2 API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "observability",
+  "name": "Observability API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "ondemandscanning",
+  "name": "On-Demand Scanning API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "oracledatabase",
+  "name": "Oracle Database@Google Cloud API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "orgpolicy",
+  "name": "Organization Policy API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "osconfig",
+  "name": "OS Config API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "oslogin",
+  "name": "Cloud OS Login API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "pagespeedonline",
+  "name": "PageSpeed Insights API",
+  "detail": "v5"
+ },
+ {
+  "cloud": "gcp",
+  "id": "parallelstore",
+  "name": "Parallelstore API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "parametermanager",
+  "name": "Parameter Manager API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "paymentsresellersubscription",
+  "name": "Payments Reseller Subscription API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "people",
+  "name": "People API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "places",
+  "name": "Places API (New)",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "playcustomapp",
+  "name": "Google Play Custom App Publishing API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "playdeveloperreporting",
+  "name": "Google Play Developer Reporting API",
+  "detail": "v1beta1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "playgrouping",
+  "name": "Google Play Grouping API",
+  "detail": "v1alpha1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "playintegrity",
+  "name": "Google Play Integrity API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "policyanalyzer",
+  "name": "Policy Analyzer API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "policysimulator",
+  "name": "Policy Simulator API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "policytroubleshooter",
+  "name": "Policy Troubleshooter API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "pollen",
+  "name": "Pollen API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "poly",
+  "name": "Poly API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "privateca",
+  "name": "Certificate Authority API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "prod_tt_sasportal",
+  "name": "SAS Portal API (Testing)",
+  "detail": "v1alpha1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "publicca",
+  "name": "Public Certificate Authority API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "pubsub",
+  "name": "Cloud Pub/Sub API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "pubsublite",
+  "name": "Pub/Sub Lite API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "rapidmigrationassessment",
+  "name": "Rapid Migration Assessment API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "readerrevenuesubscriptionlinking",
+  "name": "Reader Revenue Subscription Linking API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "realtimebidding",
+  "name": "Real-time Bidding API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "recaptchaenterprise",
+  "name": "reCAPTCHA Enterprise API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "recommendationengine",
+  "name": "Recommendations AI (Beta)",
+  "detail": "v1beta1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "recommender",
+  "name": "Recommender API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "redis",
+  "name": "Google Cloud Memorystore for Redis API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "reseller",
+  "name": "Google Workspace Reseller API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "retail",
+  "name": "AI Commerce Search API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "run",
+  "name": "Cloud Run Admin API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "runtimeconfig",
+  "name": "Cloud Runtime Configuration API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "saasservicemgmt",
+  "name": "App Lifecycle Manager API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "safebrowsing",
+  "name": "Safe Browsing API",
+  "detail": "v5"
+ },
+ {
+  "cloud": "gcp",
+  "id": "sasportal",
+  "name": "SAS Portal API",
+  "detail": "v1alpha1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "script",
+  "name": "Apps Script API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "searchads360",
+  "name": "Search Ads 360 Reporting API",
+  "detail": "v23"
+ },
+ {
+  "cloud": "gcp",
+  "id": "searchconsole",
+  "name": "Google Search Console API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "secretmanager",
+  "name": "Secret Manager API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "securesourcemanager",
+  "name": "Secure Source Manager API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "securitycenter",
+  "name": "Security Command Center API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "securityposture",
+  "name": "Security Posture API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "serviceconsumermanagement",
+  "name": "Service Consumer Management API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "servicecontrol",
+  "name": "Service Control API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "servicedirectory",
+  "name": "Service Directory API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "servicemanagement",
+  "name": "Service Management API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "servicenetworking",
+  "name": "Service Networking API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "serviceusage",
+  "name": "Service Usage API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "sheets",
+  "name": "Google Sheets API",
+  "detail": "v4"
+ },
+ {
+  "cloud": "gcp",
+  "id": "siteVerification",
+  "name": "Site Verification API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "slides",
+  "name": "Google Slides API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "smartdevicemanagement",
+  "name": "Smart Device Management API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "solar",
+  "name": "Solar API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "spanner",
+  "name": "Cloud Spanner API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "speech",
+  "name": "Cloud Speech-to-Text API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "sqladmin",
+  "name": "Cloud SQL Admin API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "storage",
+  "name": "Cloud Storage API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "storagebatchoperations",
+  "name": "Storage Batch Operations API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "storagetransfer",
+  "name": "Storage Transfer API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "streetviewpublish",
+  "name": "Street View Publish API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "sts",
+  "name": "Security Token Service API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "tagmanager",
+  "name": "Tag Manager API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "tasks",
+  "name": "Google Tasks API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "testing",
+  "name": "Cloud Testing API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "texttospeech",
+  "name": "Cloud Text-to-Speech API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "threatintelligence",
+  "name": "Threat Intelligence API",
+  "detail": "v1beta"
+ },
+ {
+  "cloud": "gcp",
+  "id": "toolresults",
+  "name": "Cloud Tool Results API",
+  "detail": "v1beta3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "tpu",
+  "name": "Cloud TPU API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "trafficdirector",
+  "name": "Traffic Director API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "transcoder",
+  "name": "Transcoder API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "translate",
+  "name": "Cloud Translation API",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "travelimpactmodel",
+  "name": "Travel Impact Model API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "vault",
+  "name": "Google Vault API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "verifiedaccess",
+  "name": "Chrome Verified Access API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "versionhistory",
+  "name": "versionhistory.googleapis.com API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "vision",
+  "name": "Cloud Vision API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "vmmigration",
+  "name": "VM Migration API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "vmwareengine",
+  "name": "VMware Engine API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "vpcaccess",
+  "name": "Serverless VPC Access API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "walletobjects",
+  "name": "Google Wallet API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "weather",
+  "name": "Weather API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "webcontentpublisher",
+  "name": "Web Content Publisher API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "webfonts",
+  "name": "Web Fonts Developer API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "webrisk",
+  "name": "Web Risk API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "websecurityscanner",
+  "name": "Web Security Scanner API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "workflowexecutions",
+  "name": "Workflow Executions API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "workflows",
+  "name": "Workflows API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "workloadmanager",
+  "name": "Workload Manager API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "workspaceevents",
+  "name": "Google Workspace Events API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "workstations",
+  "name": "Cloud Workstations API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "gcp",
+  "id": "youtube",
+  "name": "YouTube Data API v3",
+  "detail": "v3"
+ },
+ {
+  "cloud": "gcp",
+  "id": "youtubeAnalytics",
+  "name": "YouTube Analytics API",
+  "detail": "v2"
+ },
+ {
+  "cloud": "gcp",
+  "id": "youtubereporting",
+  "name": "YouTube Reporting API",
+  "detail": "v1"
+ },
+ {
+  "cloud": "azure",
+  "id": "EnterpriseKnowledgeGraph",
+  "name": "Microsoft.EnterpriseKnowledgeGraph",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "addons",
+  "name": "Microsoft.Addons",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "adhybridhealthservice",
+  "name": "Microsoft.ADHybridHealthService",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "advisor",
+  "name": "Microsoft.Advisor",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "agricultureplatform",
+  "name": "Microsoft.AgriculturePlatform",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "agrifood",
+  "name": "Microsoft.AgFoodPlatform",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "ai",
+  "name": "ai",
+  "detail": "data"
+ },
+ {
+  "cloud": "azure",
+  "id": "aiinfraoptimization",
+  "name": "Microsoft.AIInfraOptimization",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "alertsmanagement",
+  "name": "Microsoft.AlertsManagement",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "analysisservices",
+  "name": "Microsoft.AnalysisServices",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "anyscale",
+  "name": "Anyscale.Platform",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "apicenter",
+  "name": "Microsoft.ApiCenter",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "apimanagement",
+  "name": "Microsoft.ApiManagement",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "app",
+  "name": "Microsoft.App",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "appcomplianceautomation",
+  "name": "Microsoft.AppComplianceAutomation",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "appconfiguration",
+  "name": "Microsoft.AppConfiguration",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "applicationinsights",
+  "name": "Microsoft.Insights",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "applink",
+  "name": "Microsoft.AppLink",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "appplatform",
+  "name": "Microsoft.AppPlatform",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "artifactsigning",
+  "name": "artifactsigning",
+  "detail": "data"
+ },
+ {
+  "cloud": "azure",
+  "id": "attestation",
+  "name": "Microsoft.Attestation",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "authorization",
+  "name": "Microsoft.Authorization",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "automanage",
+  "name": "Microsoft.Automanage",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "automation",
+  "name": "Microsoft.Automation",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "awsconnector",
+  "name": "Microsoft.AwsConnector",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azsadmin",
+  "name": "Microsoft.AzureBridge.Admin, Microsoft.Backup.Admin, Microsoft.Commerce.Admin, Microsoft.Compute.Admin, Microsoft.ContainerRegistry.Admin, Microsoft.ContainerService.Admin, Microsoft.Deployment.Admin, Microsoft.Fabric.Admin, Microsoft.Gallery.Admin, Microsoft.InfrastructureInsights.Admin, Microsoft.KeyVault.Admin, Microsoft.Network.Admin, Microsoft.Storage.Admin, Microsoft.Subscriptions, Microsoft.Subscriptions.Admin, Microsoft.Update.Admin",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azure-kusto",
+  "name": "Microsoft.Kusto",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azure-native-integrations",
+  "name": "Kore.AgentPlatform",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azureactivedirectory",
+  "name": "Microsoft.Aadiam",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azurearcdata",
+  "name": "Microsoft.AzureArcData",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azuredata",
+  "name": "Microsoft.AzureData",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azuredatatransfer",
+  "name": "Microsoft.AzureDataTransfer",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azuredependencymap",
+  "name": "Microsoft.DependencyMap",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azurefleet",
+  "name": "Microsoft.AzureFleet",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azureintegrationspaces",
+  "name": "Microsoft.IntegrationSpaces",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azurelargeinstance",
+  "name": "Microsoft.AzureLargeInstance",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azureresiliencemanagement",
+  "name": "Microsoft.AzureResilienceManagement",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azurestack",
+  "name": "Microsoft.AzureStack",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "azurestackhci",
+  "name": "Microsoft.AzureStackHCI",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "baremetalinfrastructure",
+  "name": "Microsoft.BareMetalInfrastructure",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "batch",
+  "name": "Microsoft.Batch",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "billing",
+  "name": "Microsoft.Billing",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "billingbenefits",
+  "name": "Microsoft.BillingBenefits",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "billingtrust",
+  "name": "Microsoft.BillingTrust",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "blueprint",
+  "name": "Microsoft.Blueprint",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "botservice",
+  "name": "Microsoft.BotService",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "carbon",
+  "name": "Microsoft.Carbon",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "cdn",
+  "name": "Microsoft.Cdn",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "certificateregistration",
+  "name": "Microsoft.CertificateRegistration",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "chaos",
+  "name": "Microsoft.Chaos",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "cloudhealth",
+  "name": "Microsoft.CloudHealth",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "cloudshell",
+  "name": "Microsoft.Portal",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "codesigning",
+  "name": "Microsoft.CodeSigning",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "cognitiveservices",
+  "name": "Microsoft.CognitiveServices",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "commerce",
+  "name": "Microsoft.Commerce",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "communication",
+  "name": "Microsoft.Communication",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "communitytraining",
+  "name": "Microsoft.Community",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "compute",
+  "name": "Microsoft.Compute, Microsoft.ContainerService",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "computebulkactions",
+  "name": "Microsoft.ComputeBulkActions",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "computelimit",
+  "name": "Microsoft.ComputeLimit",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "computeschedule",
+  "name": "Microsoft.ComputeSchedule",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "confidentialledger",
+  "name": "Microsoft.ConfidentialLedger",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "confluent",
+  "name": "Microsoft.Confluent",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "connectedcache",
+  "name": "Microsoft.ConnectedCache",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "connectedvmware",
+  "name": "Microsoft.ConnectedVMwarevSphere",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "consumption",
+  "name": "Microsoft.Consumption",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "containerinstance",
+  "name": "Microsoft.ContainerInstance",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "containerregistry",
+  "name": "Microsoft.ContainerRegistry",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "containerservice",
+  "name": "Microsoft.ContainerService",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "containerstorage",
+  "name": "Microsoft.ContainerStorage",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "contosowidgetmanager",
+  "name": "Azure.Contoso.WidgetManager, Microsoft.Contoso",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "cosmos-db",
+  "name": "Microsoft.DocumentDB",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "cost-management",
+  "name": "Microsoft.CostManagement",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "cpim",
+  "name": "Microsoft.AzureActiveDirectory",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "customer-insights",
+  "name": "Microsoft.CustomerInsights",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "customerlockbox",
+  "name": "Microsoft.CustomerLockbox",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "customproviders",
+  "name": "Microsoft.CustomProviders",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "dashboard",
+  "name": "Microsoft.Dashboard",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "databasefleetmanager",
+  "name": "Microsoft.DatabaseFleetManager",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "databasewatcher",
+  "name": "Microsoft.DatabaseWatcher",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "databox",
+  "name": "Microsoft.DataBox",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "databoxedge",
+  "name": "Microsoft.DataBoxEdge",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "databricks",
+  "name": "Microsoft.Databricks",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "datacatalog",
+  "name": "Microsoft.DataCatalog",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "datadog",
+  "name": "Microsoft.Datadog",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "datafactory",
+  "name": "Microsoft.DataFactory",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "datalake-analytics",
+  "name": "Microsoft.DataLakeAnalytics",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "datalake-store",
+  "name": "Microsoft.DataLakeStore",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "datamigration",
+  "name": "Microsoft.DataMigration",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "dataprotection",
+  "name": "Microsoft.DataProtection",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "datashare",
+  "name": "Microsoft.DataShare",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "dell",
+  "name": "Dell.Storage",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "desktopvirtualization",
+  "name": "Microsoft.DesktopVirtualization",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "devcenter",
+  "name": "Microsoft.DevCenter",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "developerhub",
+  "name": "Microsoft.DevHub",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "deviceprovisioningservices",
+  "name": "Microsoft.Devices",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "deviceregistry",
+  "name": "Microsoft.DeviceRegistry",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "deviceupdate",
+  "name": "Microsoft.DeviceUpdate",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "devops",
+  "name": "Microsoft.DevOps",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "devopsinfrastructure",
+  "name": "Microsoft.DevOpsInfrastructure",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "devspaces",
+  "name": "Microsoft.DevSpaces",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "devtestlabs",
+  "name": "Microsoft.DevTestLab",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "dfp",
+  "name": "Microsoft.Dynamics365Fraudprotection",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "digitalassets",
+  "name": "Microsoft.DigitalAssets",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "digitaltwins",
+  "name": "Microsoft.DigitalTwins",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "discovery",
+  "name": "Microsoft.Discovery, Microsoft.Discovery.Bookshelf, Microsoft.Discovery.Workspace",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "dnc",
+  "name": "Microsoft.DelegatedNetwork",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "dns",
+  "name": "Microsoft.Network",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "dnsresolver",
+  "name": "Microsoft.Network",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "domainregistration",
+  "name": "Microsoft.DomainRegistration",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "domainservices",
+  "name": "Microsoft.AAD",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "durabletask",
+  "name": "Microsoft.DurableTask",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "dynamicstelemetry",
+  "name": "Microsoft.DynamicsTelemetry",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "dynatrace",
+  "name": "Dynatrace.Observability",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "edge",
+  "name": "Microsoft.Edge",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "edgemarketplace",
+  "name": "Microsoft.EdgeMarketplace",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "edgeoperator",
+  "name": "Microsoft.EdgeOperator",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "edgeorder",
+  "name": "Microsoft.EdgeOrder",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "edgeorderpartner",
+  "name": "Microsoft.EdgeOrderPartner",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "edgezones",
+  "name": "Microsoft.EdgeZones",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "education",
+  "name": "Microsoft.Education",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "elastic",
+  "name": "Microsoft.Elastic",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "elasticsan",
+  "name": "Microsoft.ElasticSan",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "engagementfabric",
+  "name": "Microsoft.EngagementFabric",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "eventgrid",
+  "name": "Microsoft.EventGrid",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "eventhub",
+  "name": "Microsoft.EventHub",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "ews",
+  "name": "Microsoft.SecretSyncController",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "extendedlocation",
+  "name": "Microsoft.ExtendedLocation",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "fabric",
+  "name": "Microsoft.Fabric",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "fileshares",
+  "name": "Microsoft.FileShares",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "fist",
+  "name": "Microsoft.IoTFirmwareDefense",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "fluidrelay",
+  "name": "Microsoft.FluidRelay",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "frontdoor",
+  "name": "Microsoft.Network",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "gcpconnector",
+  "name": "Microsoft.GcpConnector",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "github-network",
+  "name": "GitHub.Network",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "graphservicesprod",
+  "name": "Microsoft.GraphServices",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "guestconfiguration",
+  "name": "Microsoft.GuestConfiguration",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "hanaonazure",
+  "name": "Microsoft.HanaOnAzure",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "hardwaresecuritymodules",
+  "name": "Microsoft.HardwareSecurityModules",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "hdinsight",
+  "name": "Microsoft.HDInsight",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "healthbot",
+  "name": "Microsoft.HealthBot",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "healthcareapis",
+  "name": "Microsoft.HealthcareApis",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "healthdataaiservices",
+  "name": "Microsoft.HealthDataAIServices",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "help",
+  "name": "Microsoft.Help",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "horizondb",
+  "name": "Microsoft.HorizonDb",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "hybridaks",
+  "name": "Microsoft.HybridContainerService",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "hybridcloud",
+  "name": "Microsoft.HybridCloud",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "hybridcompute",
+  "name": "Microsoft.HybridCompute",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "hybridconnectivity",
+  "name": "Microsoft.HybridConnectivity",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "hybridkubernetes",
+  "name": "Microsoft.Kubernetes",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "hybridnetwork",
+  "name": "Microsoft.HybridNetwork",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "imagebuilder",
+  "name": "Microsoft.VirtualMachineImages",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "imds",
+  "name": "imds",
+  "detail": "data"
+ },
+ {
+  "cloud": "azure",
+  "id": "impact",
+  "name": "Microsoft.Impact",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "inferenceservice",
+  "name": "inferenceservice",
+  "detail": "data"
+ },
+ {
+  "cloud": "azure",
+  "id": "informatica",
+  "name": "Informatica.DataManagement",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "intune",
+  "name": "Microsoft.Intune",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "iotcentral",
+  "name": "Microsoft.IoTCentral",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "iothub",
+  "name": "Microsoft.Devices",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "iotoperations",
+  "name": "Microsoft.IoTOperations",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "iotoperationsdataprocessor",
+  "name": "Microsoft.IoTOperationsDataProcessor",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "iotoperationsmq",
+  "name": "Microsoft.IoTOperationsMQ",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "iotoperationsorchestrator",
+  "name": "Microsoft.IoTOperationsOrchestrator",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "iotspaces",
+  "name": "Microsoft.IoTSpaces",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "keyvault",
+  "name": "Microsoft.KeyVault",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "kubernetesconfiguration",
+  "name": "Microsoft.KubernetesConfiguration",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "kubernetesruntime",
+  "name": "Microsoft.KubernetesRuntime",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "labservices",
+  "name": "Microsoft.LabServices",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "liftrarize",
+  "name": "ArizeAi.ObservabilityEval",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "liftrcommvault",
+  "name": "Commvault.ContentStore",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "liftrhyperexecute",
+  "name": "LambdaTest.HyperExecute",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "liftrmongodb",
+  "name": "MongoDB.Atlas",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "liftrpinecone",
+  "name": "Pinecone.VectorDb",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "liftrqumulo",
+  "name": "Qumulo.Storage",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "liftrweightsandbiases",
+  "name": "Microsoft.WeightsAndBiases",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "loadtestservice",
+  "name": "Microsoft.LoadTestService",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "logic",
+  "name": "Microsoft.Logic",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "m365securityandcompliance",
+  "name": "Microsoft.M365SecurityAndCompliance",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "machinelearning",
+  "name": "Microsoft.MachineLearning",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "machinelearningservices",
+  "name": "Microsoft.MachineLearningServices",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "maintenance",
+  "name": "Microsoft.Maintenance",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "managednetwork",
+  "name": "Microsoft.ManagedNetwork",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "managednetworkfabric",
+  "name": "Microsoft.ManagedNetworkFabric",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "managedoperations",
+  "name": "Microsoft.ManagedOps",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "managedservices",
+  "name": "Microsoft.ManagedServices",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "management",
+  "name": "Microsoft.Management",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "managementpartner",
+  "name": "Microsoft.ManagementPartner",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "manufacturingplatform",
+  "name": "Microsoft.ManufacturingPlatform",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "maps",
+  "name": "Microsoft.Maps",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "mariadb",
+  "name": "Microsoft.DBforMariaDB",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "marketplace",
+  "name": "Microsoft.Marketplace",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "marketplacecatalog",
+  "name": "Microsoft.Marketplace",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "marketplacenotifications",
+  "name": "Microsoft.MarketplaceNotifications",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "marketplaceordering",
+  "name": "Microsoft.MarketplaceOrdering",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "migrate",
+  "name": "Microsoft.Migrate, Microsoft.OffAzure",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "migrateprojects",
+  "name": "Microsoft.Migrate",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "mission",
+  "name": "Microsoft.Mission",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "mongocluster",
+  "name": "Microsoft.DocumentDB",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "monitor",
+  "name": "Microsoft.Insights",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "monitoringservice",
+  "name": "Microsoft.Monitor",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "msi",
+  "name": "Microsoft.ManagedIdentity",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "mysql",
+  "name": "Microsoft.DBforMySQL",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "mysqldiscovery",
+  "name": "Microsoft.MySQLDiscovery",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "napster",
+  "name": "Napster.CompanionAPI",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "netapp",
+  "name": "Microsoft.NetApp",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "network",
+  "name": "Microsoft.Network",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "networkcloud",
+  "name": "Microsoft.NetworkCloud",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "networkfunction",
+  "name": "Microsoft.NetworkFunction",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "networksecurity",
+  "name": "Microsoft.NetworkSecurity",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "newrelic",
+  "name": "NewRelic.Observability",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "nginx",
+  "name": "Nginx.NginxPlus",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "notificationhubs",
+  "name": "Microsoft.NotificationHubs",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "oep",
+  "name": "Microsoft.OpenEnergyPlatform",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "offazurespringboot",
+  "name": "Microsoft.OffAzureSpringBoot",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "onlineexperimentation",
+  "name": "Microsoft.OnlineExperimentation",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "operationalinsights",
+  "name": "Microsoft.OperationalInsights",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "operationsmanagement",
+  "name": "Microsoft.OperationsManagement",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "oracle",
+  "name": "Oracle.Database",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "orbital",
+  "name": "Microsoft.Orbital, Microsoft.PlanetaryComputer",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "orbitalplanetarycomputer",
+  "name": "Microsoft.Orbital",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "paloaltonetworks",
+  "name": "PaloAltoNetworks.Cloudngfw",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "peering",
+  "name": "Microsoft.Peering",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "platformvalidation",
+  "name": "Microsoft.PlatformValidation",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "playwrighttesting",
+  "name": "Microsoft.AzurePlaywrightService, Microsoft.PlaywrightTesting.AuthManager",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "policyinsights",
+  "name": "Microsoft.PolicyInsights",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "portal",
+  "name": "Microsoft.Portal",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "portalservices",
+  "name": "Microsoft.PortalServices",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "postgresql",
+  "name": "Microsoft.DBforPostgreSQL",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "postgresqlhsc",
+  "name": "Microsoft.DBforPostgreSQL",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "powerbidedicated",
+  "name": "Microsoft.PowerBIdedicated",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "powerbiembedded",
+  "name": "Microsoft.PowerBI",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "powerbiprivatelinks",
+  "name": "Microsoft.PowerBI",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "powerplatform",
+  "name": "Microsoft.PowerPlatform",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "privatedns",
+  "name": "Microsoft.Network",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "professionalservice",
+  "name": "Microsoft.ProfessionalService",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "programenrollment",
+  "name": "Microsoft.ProgramEnrollment",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "programmableconnectivity",
+  "name": "Azure.ProgrammableConnectivity, Microsoft.ProgrammableConnectivity",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "providerhub",
+  "name": "Microsoft.ProviderHub",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "purestorage",
+  "name": "PureStorage.Block",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "purview",
+  "name": "Microsoft.Purview",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "purviewdatagovernace",
+  "name": "Azure.Analaytics.Purview.DataQuality",
+  "detail": "data"
+ },
+ {
+  "cloud": "azure",
+  "id": "purviewdatagovernance",
+  "name": "Azure.Analytics.Purview.UnifiedCatalog",
+  "detail": "data"
+ },
+ {
+  "cloud": "azure",
+  "id": "purviewpolicy",
+  "name": "Microsoft.Purview",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "quantum",
+  "name": "Microsoft.Quantum",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "quota",
+  "name": "Microsoft.Quota",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "recommendationsservice",
+  "name": "Microsoft.RecommendationsService",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "recoveryservices",
+  "name": "Microsoft.RecoveryServices",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "recoveryservicesbackup",
+  "name": "Microsoft.RecoveryServices",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "recoveryservicesdatareplication",
+  "name": "Microsoft.DataReplication",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "recoveryservicessiterecovery",
+  "name": "Microsoft.RecoveryServices",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "redhatopenshift",
+  "name": "Microsoft.RedHatOpenShift",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "redis",
+  "name": "Microsoft.Cache",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "redisenterprise",
+  "name": "Microsoft.Cache",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "relationships",
+  "name": "Microsoft.Relationships",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "relay",
+  "name": "Microsoft.Relay",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "reservations",
+  "name": "Microsoft.Capacity",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "resourceconnector",
+  "name": "Microsoft.ResourceConnector",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "resourcegraph",
+  "name": "Microsoft.ResourceGraph",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "resourcehealth",
+  "name": "Microsoft.ResourceHealth",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "resourcemover",
+  "name": "Microsoft.Migrate",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "resources",
+  "name": "Microsoft.Authorization, Microsoft.Features, Microsoft.Resources, Microsoft.Solutions",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "riskiq",
+  "name": "Microsoft.Easm",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "saas",
+  "name": "Microsoft.SaaS",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "scheduler",
+  "name": "Microsoft.Scheduler",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "schemaregistry",
+  "name": "schemaregistry",
+  "detail": "data"
+ },
+ {
+  "cloud": "azure",
+  "id": "scom",
+  "name": "Microsoft.Scom",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "scvmm",
+  "name": "Microsoft.ScVmm",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "search",
+  "name": "Microsoft.Search",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "security",
+  "name": "Microsoft.Security",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "securityandcompliance",
+  "name": "Microsoft.SecurityAndCompliance",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "securityinsights",
+  "name": "Microsoft.SecurityInsights",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "serialconsole",
+  "name": "Microsoft.SerialConsole",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "service-map",
+  "name": "Microsoft.OperationalInsights",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "servicebus",
+  "name": "Microsoft.ServiceBus",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "servicefabric",
+  "name": "Microsoft.ServiceFabric",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "servicefabricmanagedclusters",
+  "name": "Microsoft.ServiceFabric",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "servicefabricmesh",
+  "name": "Microsoft.ServiceFabricMesh",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "servicelinker",
+  "name": "Microsoft.ServiceLinker",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "servicenetworking",
+  "name": "Microsoft.ServiceNetworking",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "signalr",
+  "name": "Microsoft.SignalRService",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "softwareplan",
+  "name": "Microsoft.SoftwarePlan",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "solutions",
+  "name": "Microsoft.Solutions",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "sovereign",
+  "name": "Microsoft.Sovereign",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "sphere",
+  "name": "Microsoft.AzureSphere",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "splitio",
+  "name": "SplitIO.Experimentation",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "sql",
+  "name": "Microsoft.Sql",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "sqlvirtualmachine",
+  "name": "Microsoft.SqlVirtualMachine",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "standbypool",
+  "name": "Microsoft.StandbyPool",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "storage",
+  "name": "Microsoft.Storage",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "storageactions",
+  "name": "Microsoft.StorageActions",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "storagecache",
+  "name": "Microsoft.StorageCache",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "storagediscovery",
+  "name": "Microsoft.StorageDiscovery",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "storageimportexport",
+  "name": "Microsoft.ImportExport",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "storagemover",
+  "name": "Microsoft.StorageMover",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "storagepool",
+  "name": "Microsoft.StoragePool",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "storagesync",
+  "name": "Microsoft.StorageSync",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "streamanalytics",
+  "name": "Microsoft.StreamAnalytics",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "subscription",
+  "name": "Microsoft.Subscription",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "support",
+  "name": "Microsoft.Support",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "synapse",
+  "name": "Microsoft.Synapse",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "syntex",
+  "name": "Microsoft.Syntex",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "terraform",
+  "name": "Microsoft.AzureTerraform",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "testbase",
+  "name": "Microsoft.TestBase",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "timeseriesinsights",
+  "name": "Microsoft.TimeSeriesInsights",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "trafficmanager",
+  "name": "Microsoft.Network",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "translation",
+  "name": "translation",
+  "detail": "data"
+ },
+ {
+  "cloud": "azure",
+  "id": "verifiedid",
+  "name": "Microsoft.VerifiedId",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "vi",
+  "name": "Microsoft.VideoIndexer",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "vmware",
+  "name": "Microsoft.AVS",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "vmwarecloudsimple",
+  "name": "Microsoft.VMwareCloudSimple",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "web",
+  "name": "Microsoft.Web",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "webpubsub",
+  "name": "Microsoft.SignalRService",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "widget",
+  "name": "Microsoft.Widget",
+  "detail": "management + data"
+ },
+ {
+  "cloud": "azure",
+  "id": "windows365",
+  "name": "Microsoft.Windows365",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "windowsesu",
+  "name": "Microsoft.WindowsESU",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "windowsiot",
+  "name": "Microsoft.WindowsIoT",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "workloadmonitor",
+  "name": "Microsoft.WorkloadMonitor",
+  "detail": "management"
+ },
+ {
+  "cloud": "azure",
+  "id": "workloads",
+  "name": "Microsoft.Workloads",
+  "detail": "management"
+ }
+]

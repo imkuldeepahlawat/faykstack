@@ -12,6 +12,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | aws | `apigateway` | API Gateway management API | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `cloudformation` | CloudFormation | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `cloudwatch` | CloudWatch | `motoserver/moto:latest` | Apache-2.0 |
+| aws | `cognito-idp` | Cognito user pools | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `dynamodb` | DynamoDB | `amazon/dynamodb-local:latest` | Proprietary |
 | aws | `ec2` | EC2 | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `events` | EventBridge | `motoserver/moto:latest` | Apache-2.0 |

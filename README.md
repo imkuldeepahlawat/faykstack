@@ -52,7 +52,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | gcp | `storage` | Cloud Storage | `fsouza/fake-gcs-server:latest` | BSD-2-Clause |
 <!-- /mocks -->
 
-The project prefers open source images. Step Functions, Firestore and Pub/Sub use proprietary images, because no open source image has been tested for them yet.
+The project prefers open source images. Firestore and Pub/Sub use Google's proprietary emulators, because no open source image has been tested for them yet.
 
 Many AWS mocks share the Moto image, but each one you start is a separate container with its own data. Use `f7k start moto` when services need to work together.
 

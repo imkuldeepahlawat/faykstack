@@ -26,8 +26,8 @@ export const removeImage = (image) => docker(['rmi', image])
 export const removeContainer = (id) => docker(['rm', '-f', '-v', containerName(id)], { allowFailure: true })
 export const logs = (id) => { const { out, err } = docker(['logs', '--tail', '25', containerName(id)], { allowFailure: true }); return `${out}\n${err}`.trim() }
 
-export async function start(id, { image, port, command = [] }, hostPort = '') {
-  docker(['run', '-d', '--name', containerName(id), '--label', `${LABEL}=${id}`, '-p', `127.0.0.1:${hostPort}:${port}`, image, ...command])
+export async function start(id, { image, port, command = [], settings = {} }, hostPort = '') {
+  docker(['run', '-d', '--name', containerName(id), '--label', `${LABEL}=${id}`, '-p', `127.0.0.1:${hostPort}:${port}`, ...Object.entries(settings).flatMap(([k, v]) => ['-e', `${k}=${v}`]), image, ...command])
   const url = docker(['port', containerName(id), `${port}/tcp`]).out.replace('127.0.0.1', 'http://localhost')
   const deadline = Date.now() + 120_000
   while (Date.now() < deadline) {

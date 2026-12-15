@@ -10,6 +10,7 @@ Each mock below passed `f7k test`, which writes data to the running container an
 | Cloud | Mock | Service | Docker image | License |
 |---|---|---|---|---|
 | aws | `dynamodb` | DynamoDB | `amazon/dynamodb-local:latest` | Proprietary |
+| aws | `iam` | IAM | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `kms` | KMS | `nsmithuk/local-kms:latest` | MIT |
 | aws | `lambda` | Lambda management API | `motoserver/moto:latest` | Apache-2.0 |
 | aws | `moto` | Moto (many AWS services) | `motoserver/moto:latest` | Apache-2.0 |

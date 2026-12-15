@@ -26,13 +26,15 @@ export const removeImage = (image) => docker(['rmi', image])
 export const removeContainer = (id) => docker(['rm', '-f', '-v', containerName(id)], { allowFailure: true })
 export const logs = (id) => { const { out, err } = docker(['logs', '--tail', '25', containerName(id)], { allowFailure: true }); return `${out}\n${err}`.trim() }
 
-export async function start(id, { image, port, command = [], settings = {} }, hostPort = '') {
-  docker(['run', '-d', '--name', containerName(id), '--label', `${LABEL}=${id}`, '-p', `127.0.0.1:${hostPort}:${port}`, ...Object.entries(settings).flatMap(([k, v]) => ['-e', `${k}=${v}`]), image, ...command])
+export async function start(id, { image, port, command = [], setup }, hostPort = '') {
+  docker(['run', '-d', '--name', containerName(id), '--label', `${LABEL}=${id}`, '-p', `127.0.0.1:${hostPort}:${port}`, image, ...command])
   const url = docker(['port', containerName(id), `${port}/tcp`]).out.replace('127.0.0.1', 'http://localhost')
   const deadline = Date.now() + 120_000
   while (Date.now() < deadline) {
     if (!docker(['ps', '-q', '--filter', `name=^${containerName(id)}$`]).out) throw new Error(`${id} exited during startup:\n${logs(id)}`)
-    try { await fetch(url, { signal: AbortSignal.timeout(2000) }); return url } catch { await new Promise((r) => setTimeout(r, 500)) }
+    try { await fetch(url, { signal: AbortSignal.timeout(2000) }) } catch { await new Promise((r) => setTimeout(r, 500)); continue }
+    await setup?.(url)
+    return url
   }
   throw new Error(`${id} did not answer on ${url} within 120s:\n${logs(id)}`)
 }
